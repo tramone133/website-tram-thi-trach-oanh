@@ -397,3 +397,10 @@ html::before{background:linear-gradient(90deg,color-mix(in srgb,var(--paper) 80%
 .band h2{font-weight:600}
 .nav a[aria-current=page],.lang span.on,.btn.solid,.filters button[aria-pressed=true]{font-weight:600}
 .tag,.tag.ol{font-weight:500}
+/* Thẻ "ba vai trò" (và tiêu đề nhỏ h3): nền kính mờ sáng, viền trên xanh rêu, chữ bật trên ảnh nền */
+h3{font-family:var(--sans);font-weight:600;font-size:clamp(18px,1.6vw,21px);color:#2f4a34;letter-spacing:.005em}
+.roles-grid{gap:20px;border-top:0;margin-top:8px}
+.role,.role+.role{padding:26px 26px 28px;border:0;border-radius:12px;background:color-mix(in srgb,var(--paper) 82%,transparent);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);box-shadow:0 1px 0 rgba(255,255,255,.6) inset,0 10px 26px -16px rgba(30,48,32,.45);border-top:3px solid var(--leaf)}
+.role:last-child{border-right:0}
+.role p{color:var(--ink)}
+@media(max-width:760px){.roles-grid{gap:14px}.role,.role+.role{padding:22px 20px;border-bottom:0}}
