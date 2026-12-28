@@ -510,6 +510,19 @@ ${(() => { const T = tinter(); const grid = l => has(l) ? `${photoGrid(l, 'margi
   // 2) Các phần chỉ có thông tin: theo mốc thời gian
   if (has(ACT.conferences)) out.push(section(T(), 'Conferences', 'Hội thảo khoa học', 'Academic conferences', timeline(byDate(ACT.conferences).map(w => row(w)))));
   out.push(section(T(), 'Workshops & residencies', 'Workshop, trại sáng tác & hoạt động chuyên môn', 'Workshops, residencies & professional activities', timeline(byDate(ACT.workshops).map(w => row(w)))));
+  // 4) Bài báo nổi bật ở cuối trang
+  const PF = ACT.press_feature || {};
+  if (PF.title) out.push(`<section class="band press-feature"><div class="wrap">
+  <a class="pf-card" href="${esc(safeUrl(PF.url) || '#')}" target="_blank" rel="noopener">
+    ${PF.image ? `<div class="pf-img"><img src="${img(PF.image)}" alt="${esc(t(PF, 'image_alt'))}" loading="lazy"></div>` : ''}
+    <div class="pf-body">
+      <p class="pf-kicker">${esc(t(PF, 'kicker'))}</p>
+      <h2 class="pf-title">“${esc(t(PF, 'title'))}”</h2>
+      <p class="pf-meta">${esc(t(PF, 'meta'))}</p>
+      <span class="btn solid">${L('Đọc bài trên Báo Đà Nẵng', 'Read the article')} →</span>
+    </div>
+  </a>
+</div></section>`);
   // 3) Tư liệu chứng nhận (bản scan) ở cuối
   if (certs) out.push(section(T(), 'Archive', 'Tư liệu chứng nhận', 'Certificates archive', `<p class="muted">${L('Giấy khen, chứng nhận triển lãm và chứng chỉ workshop. Chọn ảnh để phóng to.', 'Certificates of merit, exhibition certificates and workshop diplomas (in Vietnamese). Select an image to enlarge.')}</p><div class="certs" style="margin-top:32px">${certs}</div>`, true));
   return out.join('\n'); })()}

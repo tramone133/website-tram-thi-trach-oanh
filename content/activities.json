@@ -378,5 +378,17 @@
       "detail_en": "Da Nang Radio and Television"
     }
   ],
-  "portrait": "/assets/img/uploads/hoat-dong-dau-trang.jpg"
+  "portrait": "/assets/img/uploads/hoat-dong-dau-trang.jpg",
+  "press_feature": {
+    "image": "/assets/img/uploads/2016-bao-da-nang-cham-vao-giac-mo-do-hoa.jpg",
+    "image_alt": "Trầm Thị Trạch Oanh bên tác phẩm bookart tại triển lãm, ảnh minh họa bài báo",
+    "image_alt_en": "Trầm Thị Trạch Oanh beside her bookart work at the exhibition, photo from the article",
+    "kicker": "Báo Đà Nẵng đưa tin",
+    "kicker_en": "Featured in Báo Đà Nẵng",
+    "title": "Chạm vào giấc mơ đồ họa sắp đặt…",
+    "title_en": "Touching the dream of installation printmaking…",
+    "meta": "Báo Đà Nẵng (baodanang.vn) · chuyên mục Xã hội · tác giả Song Anh · 24/03/2016",
+    "meta_en": "Báo Đà Nẵng (baodanang.vn) · Society section · by Song Anh · 24/03/2016 (in Vietnamese)",
+    "url": "https://baodanang.vn/cham-vao-giac-mo-do-hoa-sap-dat-3105734.html"
+  }
 }
