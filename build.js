@@ -254,6 +254,7 @@ function page(fn, title, desc, body, opts = {}) {
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="google-site-verification" content="9jYqaqeFTawk8e_gjAx4fDu-vPLrpiI-G1KLGwZlod4">
 <title>${esc(title)}</title>
 <meta name="description" content="${esc(desc)}">
 <meta name="author" content="${esc(NAME)}">
