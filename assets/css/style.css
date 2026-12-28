@@ -483,3 +483,4 @@ a.soc.js-zalo:hover .zt{fill:#0068ff}
 .page-head.has-pic .kicker,.page-head.has-pic h1,.page-head.has-pic .en{grid-column:1}
 .page-head.has-pic .ph-pic{grid-column:2;grid-row:1/4;align-self:center;margin-right:8px}.ph-pic::before{transform:translate(8px,8px)}
 .page-head.has-pic .lead,.page-head.has-pic .btns,.page-head.has-pic .btn{grid-column:1/-1}}
+.ph-pic img{object-position:50% 25%}

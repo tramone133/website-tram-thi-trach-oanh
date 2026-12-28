@@ -446,7 +446,7 @@ ${section(true, 'Academic profiles', 'Hồ sơ học thuật & trích dẫn', 'A
     L(`Tác phẩm đồ họa của họa sĩ ${NAME}: ${(WORKS.items || []).slice(0, 4).map(w => w.title).join(', ')}; danh sách triển lãm và giải thưởng mỹ thuật.`,
       `Prints, bookart and installations by Vietnamese artist ${NAME}, with exhibitions and art awards.`),
     head(L('Tác phẩm & Triển lãm', 'Artworks & Exhibitions'), L('Tác phẩm', 'Artworks'), L('Artworks & Exhibitions', 'Tác phẩm & Triển lãm'),
-      L('Tranh khắc gỗ, khắc đồng, etching, in lưới, bookart printmaking và tác phẩm sắp đặt.', 'Woodcuts, copper engravings, etchings, screen prints, bookart printmaking and installations.')) + `
+      L('Tranh khắc gỗ, khắc đồng, etching, in lưới, bookart printmaking và tác phẩm sắp đặt.', 'Woodcuts, copper engravings, etchings, screen prints, bookart printmaking and installations.'), '', WORKS.portrait) + `
 <section class="band"><div class="wrap">
   <div class="filters" role="group" aria-label="${L('Lọc theo kỹ thuật', 'Filter by technique')}">
     <button data-f="all" aria-pressed="true">${L('Tất cả', 'All')}</button>

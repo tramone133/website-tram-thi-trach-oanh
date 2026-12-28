@@ -638,6 +638,10 @@ collections:
     label: Tác phẩm
     file: content/works.json
     fields:
+    - name: portrait
+      label: Ảnh đại diện đầu trang
+      widget: image
+      required: false
     - name: items
       label: Danh sách tác phẩm
       widget: list
