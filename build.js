@@ -520,7 +520,7 @@ ${lb}`);
   page('contact.html', L(`Liên hệ – TS. ${NAME}`, `Contact – Dr. ${NAME}`),
     L(`Thông tin liên hệ TS. ${NAME}, Khoa Giáo dục Nghệ thuật – Thể chất, Trường Đại học Sư phạm – Đại học Đà Nẵng: email, lý lịch khoa học, ORCID, Google Scholar.`,
       `Contact Dr. ${NAME}, Faculty of Arts and Physical Education, University of Education – The University of Da Nang: email, scientific CV, ORCID, Google Scholar.`),
-    head(L('Liên hệ', 'Contact'), L('Liên hệ', 'Contact'), L('Contact', 'Liên hệ'), t(CONTACT, 'lead')) + section(false, 'Get in touch', 'Thông tin liên hệ', 'Contact details', `<ul class="contact-list">
+    head(L('Liên hệ', 'Contact'), L('Liên hệ', 'Contact'), L('Contact', 'Liên hệ'), t(CONTACT, 'lead'), '', CONTACT.portrait || S.portrait) + section(false, 'Get in touch', 'Thông tin liên hệ', 'Contact details', `<ul class="contact-list">
   <li><span class="k">${L('Email công việc', 'Work email')}</span><span class="v">${email}</span></li>
   <li><span class="k">${L('Đơn vị công tác', 'Affiliation')}</span><span class="v">${esc(t(CONTACT, 'unit')).replace(/\n/g, '<br>')}</span></li>
   <li><span class="k">${L('Lý lịch khoa học', 'Scientific CV')}</span><span class="v">${linkOrWait(CONTACT.scv)}</span></li>
