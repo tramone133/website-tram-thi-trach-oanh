@@ -8,6 +8,11 @@
       const open = nav.classList.toggle('open');
       btn.setAttribute('aria-expanded', open);
     });
+    // Bấm ra ngoài hoặc chọn một mục thì đóng menu
+    document.addEventListener('click', e => {
+      if (nav.classList.contains('open') && !nav.contains(e.target) && !btn.contains(e.target)) { nav.classList.remove('open'); btn.setAttribute('aria-expanded', false); }
+    });
+    document.addEventListener('keydown', e => { if (e.key === 'Escape' && nav.classList.contains('open')) { nav.classList.remove('open'); btn.setAttribute('aria-expanded', false); btn.focus(); } });
   }
 
   // Bộ lọc tác phẩm theo kỹ thuật (trang Tác phẩm)
