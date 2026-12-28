@@ -470,7 +470,7 @@ ${section(true, 'Awards', 'Giải thưởng', 'Awards', timeline((AWARDS.items |
   page('teaching.html', L(`Giảng dạy – TS. ${NAME} | Giáo dục Mỹ thuật, ĐH Sư phạm – ĐH Đà Nẵng`, `Teaching – Dr. ${NAME} | Art education, University of Education – The University of Da Nang`),
     L(`Hoạt động giảng dạy của TS. ${NAME} tại Khoa Giáo dục Nghệ thuật – Thể chất, Trường Đại học Sư phạm – Đại học Đà Nẵng: giáo dục mỹ thuật, bồi dưỡng giáo viên, công nghệ số và AI trong giáo dục nghệ thuật.`,
       `Teaching by Dr. ${NAME} at the Faculty of Arts and Physical Education, University of Education – The University of Da Nang: art education, teacher training, digital technology and AI in art education.`),
-    head(L('Giảng dạy & Giáo dục', 'Teaching & Education'), L('Giảng dạy', 'Teaching'), L('Teaching & Education', 'Giảng dạy & Giáo dục'), t(TEACH, 'lead')) + `
+    head(L('Giảng dạy & Giáo dục', 'Teaching & Education'), L('Giảng dạy', 'Teaching'), L('Teaching & Education', 'Giảng dạy & Giáo dục'), t(TEACH, 'lead'), '', TEACH.portrait) + `
 ${(() => { const T = tinter(); const grid = l => has(l) ? `${photoGrid(l, 'margin-bottom:40px')}` : '';
   const out = [];
   out.push(section(T(), 'University teaching', 'Hoạt động giảng dạy', 'University teaching', grid(TEACH.photos) + timeline((TEACH.positions || []).map(p => row(p))), true));

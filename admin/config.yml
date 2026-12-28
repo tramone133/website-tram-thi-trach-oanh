@@ -1140,6 +1140,10 @@ collections:
     label: Giảng dạy
     file: content/teaching.json
     fields:
+    - name: portrait
+      label: Ảnh đầu trang
+      widget: image
+      required: false
     - name: lead
       label: Câu dẫn
       widget: text
