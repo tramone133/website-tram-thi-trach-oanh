@@ -259,7 +259,7 @@ function page(fn, title, desc, body, opts = {}) {
   const navFn = opts.navAs || fn;
   const nav = PAGES.map((h, i) => `<a href="${h}"${h === navFn ? ' aria-current="page"' : ''}>${names[i]}</a>`).join('\n      ');
   const ogSrc = S.og_image || S.portrait;
-  const og = ogSrc ? `\n<meta property="og:image" content="${esc(SITE + '/' + ogSrc.replace(/^\//, ''))}">` : '';
+  const og = ogSrc ? `\n<meta property="og:image" content="${esc(SITE + '/' + ogSrc.replace(/^\//, ''))}">\n<meta property="og:image:width" content="1200">\n<meta property="og:image:height" content="630">\n<meta name="twitter:card" content="summary_large_image">` : '';
   const ld = opts.ld ? `\n<script type="application/ld+json">${JSON.stringify(person()).replace(/</g, '\\u003c')}</script>` : '';
   const idw = (!EN() && fn === 'index.html') ? `\n<script src="https://identity.netlify.com/v1/netlify-identity-widget.js"></script>` : '';
   const other = EN() ? `../${fn === 'index.html' ? 'index.html' : fn}` : `en/${fn}`;
