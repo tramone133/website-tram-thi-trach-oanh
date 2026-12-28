@@ -378,10 +378,6 @@ ${(has(TEACH.training_photos) || has(RES.conference_photos)) ? `<section class="
   <p class="hl-more"><a class="more" href="research.html">${L('Xem chi tiết ở trang Nghiên cứu', 'Details on the Research page')}</a></p>` : ''}
 </div></section>` : ''}
 
-${has(S.highlights) ? `<section class="band tint"><div class="wrap">
-  <p class="kicker">${L('Thành tựu nổi bật · Highlights', 'Highlights · Thành tựu nổi bật')}</p>
-  <div class="facts">${S.highlights.map(h => `<div class="fact reveal"><div class="n">${esc(t(h, 'number'))}</div><p>${esc(t(h, 'text'))}</p></div>`).join('')}</div>
-</div></section>` : ''}
 
 ${HF.image ? `<section class="band"><div class="wrap feature">
   <div class="plate has-img"><img src="${img(HF.image)}" alt="${esc(t(HF, 'title'))}" loading="lazy"></div>
@@ -398,7 +394,12 @@ ${featured.length ? `<section class="band tint"><div class="wrap">
 </div></section>
 ${lb}` : ''}
 
-${section(false, 'News', 'Hoạt động mới', 'Latest news', timeline((NEWS.items || []).map(n => row(n)), { olive: true }))}`, { ld: true });
+${section(false, 'News', 'Hoạt động mới', 'Latest news', timeline((NEWS.items || []).map(n => row(n)), { olive: true }))}
+
+${has(S.highlights) ? `<section class="band tint"><div class="wrap">
+  <p class="kicker">${L('Thành tựu nổi bật · Highlights', 'Highlights · Thành tựu nổi bật')}</p>
+  <div class="facts">${S.highlights.map(h => `<div class="fact reveal"><div class="n">${esc(t(h, 'number'))}</div><p>${esc(t(h, 'text'))}</p></div>`).join('')}</div>
+</div></section>` : ''}`, { ld: true });
 
   /* ---------- GIỚI THIỆU ---------- */
   page('about.html', L(`Giới thiệu – ${NAME} | Tiểu sử, đào tạo, công tác`, `About – Dr. ${NAME} | Biography, education, career`),
