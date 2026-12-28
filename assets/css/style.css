@@ -484,3 +484,15 @@ a.soc.js-zalo:hover .zt{fill:#0068ff}
 .page-head.has-pic .ph-pic{grid-column:2;grid-row:1/4;align-self:center;margin-right:8px}.ph-pic::before{transform:translate(8px,8px)}
 .page-head.has-pic .lead,.page-head.has-pic .btns,.page-head.has-pic .btn{grid-column:1/-1}}
 .ph-pic img{object-position:50% 25%}
+/* Đầu trang có ảnh: ảnh bên trái, chữ bên phải (máy tính & điện thoại) */
+.page-head.has-pic .wrap{grid-template-columns:minmax(220px,340px) minmax(0,1fr)}
+.page-head.has-pic .ph-pic{grid-column:1;grid-row:1;margin-right:14px}
+.page-head.has-pic .ph-text{grid-column:2;grid-row:1}
+@media(max-width:820px){
+  .page-head.has-pic .wrap{grid-template-columns:50% minmax(0,1fr);gap:18px}
+  .page-head.has-pic .ph-pic{grid-column:1;grid-row:1/4;margin-right:8px}
+  .page-head.has-pic .kicker,.page-head.has-pic h1,.page-head.has-pic .en{grid-column:2}
+  .page-head.has-pic .kicker{align-self:end}
+  .page-head.has-pic h1{font-size:clamp(30px,8.5vw,44px)}
+  .page-head.has-pic .lead,.page-head.has-pic .btns{grid-column:1/-1;margin-top:22px}
+}
