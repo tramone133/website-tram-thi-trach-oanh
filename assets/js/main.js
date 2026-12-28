@@ -59,3 +59,13 @@ document.querySelectorAll('.js-zalo').forEach(function (a) {
     window.open('https://zalo.me/' + n, '_blank', 'noopener');
   });
 });
+// Thanh liên hệ nổi: hiện sau khi lướt qua màn hình đầu, ẩn khi tới chân trang
+(function () {
+  var f = document.querySelector('.float-soc'), foot = document.querySelector('.site-foot');
+  if (!f) return;
+  function u() {
+    var nearFoot = foot && foot.getBoundingClientRect().top < window.innerHeight - 40;
+    f.classList.toggle('show', window.scrollY > window.innerHeight * 0.5 && !nearFoot);
+  }
+  window.addEventListener('scroll', u, { passive: true }); u();
+})();

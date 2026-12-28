@@ -546,7 +546,10 @@ function footContact() {
     ? `<a class="soc" href="${esc(href)}"${ext ? ' target="_blank" rel="noopener"' : ''} aria-label="${esc(label)}" title="${esc(label)}">${ic[key]}</a>`
     : `<span class="soc off" title="${esc(label)}: ${L('đang cập nhật', 'coming soon')}">${ic[key]}</span>`;
   const mail = CONTACT.email || '';
-  return `<div class="foot-contact">
+  const fl = `<div class="float-soc" aria-label="${L('Liên hệ nhanh', 'Quick contact')}">
+  ${mail ? `<a class="soc mail" href="mailto:${esc(mail)}" aria-label="Email" title="Email">${ic.mail}</a>` : ''}${CONTACT.facebook ? item(CONTACT.facebook, 'fb', 'Facebook', true) : ''}${CONTACT.zalo ? zItem(CONTACT.zalo) : ''}
+</div>`;
+  return `${fl}<div class="foot-contact">
         <span class="foot-k">${L('Liên hệ', 'Contact')}</span>
         ${mail ? `<a class="foot-mail" href="mailto:${esc(mail)}">${ic.mail}<span>${esc(mail)}</span></a>` : ''}
         <span class="foot-soc">${item(CONTACT.facebook, 'fb', 'Facebook', true)}${zItem(CONTACT.zalo)}</span>

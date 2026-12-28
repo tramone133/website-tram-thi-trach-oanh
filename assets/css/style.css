@@ -437,3 +437,23 @@ a.soc:hover,a.soc:focus-visible{background:var(--leaf-grad);color:#fff;transform
 @media (max-width:560px){.foot-mail span{font-size:13px}}
 a.soc:hover .zt,a.soc:focus-visible .zt{fill:#46644a}
 .js-zalo svg{width:26px;height:26px}
+/* Biểu tượng mạng xã hội: to hơn, màu thương hiệu để dễ nhận ra */
+.soc{width:46px;height:46px}
+.soc svg{width:24px;height:24px}
+a.soc[aria-label="Facebook"]{background:#1877f2;color:#fff;border-color:transparent}
+a.soc.js-zalo{background:#0068ff;color:#fff;border-color:transparent}
+a.soc.js-zalo .zt{fill:#0068ff}
+a.soc.js-zalo svg{width:32px;height:32px}
+a.soc[aria-label="Facebook"] svg{width:26px;height:26px}
+a.soc[aria-label="Facebook"]:hover,a.soc.js-zalo:hover{filter:brightness(1.08);background-image:none}
+a.soc[aria-label="Facebook"]:hover{background:#1877f2}
+a.soc.js-zalo:hover{background:#0068ff}
+a.soc.js-zalo:hover .zt{fill:#0068ff}
+.foot-mail{min-height:46px}
+/* Thanh liên hệ nổi bên phải, hiện khi lướt */
+.float-soc{position:fixed;right:14px;top:50%;z-index:60;display:flex;flex-direction:column;gap:10px;transform:translate(80px,-50%);opacity:0;transition:transform .35s ease,opacity .35s ease;pointer-events:none}
+.float-soc.show{transform:translate(0,-50%);opacity:1;pointer-events:auto}
+.float-soc .soc{width:48px;height:48px;box-shadow:0 6px 16px -6px rgba(20,35,22,.55)}
+.float-soc .soc.mail{background:var(--leaf-grad);color:#fff;border-color:transparent}
+@media (max-width:700px){.float-soc{right:10px;top:auto;bottom:18px;transform:translate(70px,0)}.float-soc.show{transform:none}.float-soc .soc{width:44px;height:44px}}
+@media print{.float-soc{display:none}}
