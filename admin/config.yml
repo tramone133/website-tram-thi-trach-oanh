@@ -413,6 +413,10 @@ collections:
     label: Nghiên cứu & Công bố
     file: content/research.json
     fields:
+    - name: portrait
+      label: Ảnh đại diện đầu trang
+      widget: image
+      required: false
     - name: lead
       label: Câu dẫn
       widget: text

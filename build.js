@@ -211,9 +211,10 @@ const section = (tint, kickerEn, h2vi, h2en, inner, wide) => {
 </div></section>`;
 };
 
-const head = (kicker, h1, sub, lead, extra = '') => `<section class="page-head"><div class="wrap">
+const head = (kicker, h1, sub, lead, extra = '', pic = '') => `<section class="page-head${pic ? ' has-pic' : ''}"><div class="wrap">${pic ? '<div class="ph-text">' : ''}
   <p class="kicker">${kicker}</p><h1>${h1}</h1><span class="en">${sub}</span>
-  ${lead ? `<p class="lead">${esc(lead)}</p>` : ''}${extra}
+  ${lead ? `<p class="lead">${esc(lead)}</p>` : ''}${extra}${pic ? `</div>
+  <div class="ph-pic"><img src="${img(pic)}" alt="${L('Chân dung TS. ', 'Portrait of Dr. ')}${esc(NAME)}" fetchpriority="high"></div>` : ''}
 </div></section>`;
 
 function linkOrWait(u, label) { const s = safeUrl(u); return s ? `<a href="${esc(s)}">${esc(label || s.replace(/^https?:\/\//, ''))}</a>` : `<span class="muted">${L('Đang cập nhật', 'To be updated')}</span>`; }
@@ -428,7 +429,7 @@ ${section(false, 'Statement', 'Định hướng học thuật & nghệ thuật',
   page('research.html', L(`Nghiên cứu & Công bố – TS. ${NAME} | Lý luận và Lịch sử Mỹ thuật`, `Research & Publications – Dr. ${NAME} | Art Theory and History`),
     L(`Công trình nghiên cứu, bài báo khoa học, sách, đề tài và luận án tiến sĩ của TS. ${NAME} về tranh khắc kim loại Việt Nam, lý luận và lịch sử mỹ thuật, giáo dục nghệ thuật.`,
       `Research, journal articles, books and projects by Dr. ${NAME} on Vietnamese intaglio printmaking, art theory and history, and art education.`),
-    head(L('Nghiên cứu & Công bố', 'Research & Publications'), L('Nghiên cứu khoa học', 'Research'), L('Research & Publications', 'Nghiên cứu & Công bố'), t(RES, 'lead'), scvBtn) + `
+    head(L('Nghiên cứu & Công bố', 'Research & Publications'), L('Nghiên cứu khoa học', 'Research'), L('Research & Publications', 'Nghiên cứu & Công bố'), t(RES, 'lead'), scvBtn, RES.portrait) + `
 ${section(true, 'Research interests', 'Hướng nghiên cứu', 'Research interests', fieldsList)}
 ${section(false, 'Doctoral dissertation', 'Luận án tiến sĩ', 'Doctoral dissertation', timeline([{ date: L('Tiến sĩ', 'PhD') + (has(D.year) ? ' · ' + D.year : ''), title: dissTitle.replace(/&quot;/g, '"'), detail: dissDetail, url: D.url }]))}
 ${section(true, 'International journal articles', 'Bài báo quốc tế', 'International journal articles', pubList(RES.international))}
