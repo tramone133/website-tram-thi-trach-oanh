@@ -412,3 +412,8 @@ h3{font-weight:600;letter-spacing:.01em}
 .tag,.tag.ol{font-weight:600;letter-spacing:.04em}
 .band .kicker{font-weight:600;letter-spacing:.12em}
 .nav a[aria-current=page],.btn.solid,.filters button[aria-pressed=true]{font-weight:600;letter-spacing:.02em}
+/* Chân trang: các liên kết thành nút viên, nổi bật, dễ bấm */
+.site-foot nav{gap:10px}
+.site-foot nav a{display:inline-flex;align-items:center;min-height:38px;padding:7px 16px;border-radius:999px;font-family:var(--display);font-weight:600;font-size:13.5px;letter-spacing:.02em;color:#2f4a34;background:color-mix(in srgb,var(--leaf) 12%,var(--paper));border:1px solid color-mix(in srgb,var(--leaf) 28%,transparent);box-shadow:0 3px 8px -5px rgba(30,48,32,.45);transition:background .2s,color .2s,transform .2s,box-shadow .2s}
+.site-foot nav a:hover,.site-foot nav a:focus-visible{background:var(--leaf-grad);color:#fff;border-color:transparent;transform:translateY(-1px);box-shadow:0 8px 16px -8px rgba(30,48,32,.6)}
+.site-foot nav a:last-child{background:var(--leaf-grad);color:#fff;border-color:transparent}
