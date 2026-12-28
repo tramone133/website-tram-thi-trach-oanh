@@ -898,6 +898,10 @@ collections:
     label: Hoạt động & Truyền thông
     file: content/activities.json
     fields:
+    - name: portrait
+      label: Ảnh đầu trang
+      widget: image
+      required: false
     - name: workshops
       label: Workshop, trại sáng tác, hoạt động chuyên môn
       widget: list

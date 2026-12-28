@@ -500,7 +500,7 @@ ${lb}`, { navAs: 'teaching.html' });
     L(`Hoạt động chuyên môn của ${NAME}: workshop đồ họa, trại sáng tác, hội thảo khoa học, sự kiện nghệ thuật và báo chí.`,
       `Professional activities of ${NAME}: printmaking workshops, artist residencies, conferences, art events and press coverage.`),
     head(L('Hoạt động & Truyền thông', 'Activities & Media'), L('Hoạt động', 'Activities'), L('Activities & Media', 'Hoạt động & Truyền thông'),
-      L('Workshop, trại sáng tác, hội thảo, sự kiện nghệ thuật và thông tin báo chí.', 'Workshops, residencies, conferences, art events and press coverage.')) + `
+      L('Workshop, trại sáng tác, hội thảo, sự kiện nghệ thuật và thông tin báo chí.', 'Workshops, residencies, conferences, art events and press coverage.'), '', ACT.portrait) + `
 ${(() => { const T = tinter(); const grid = l => has(l) ? `${photoGrid(l, 'margin-bottom:40px')}` : '';
   const out = [];
   // 1) Các phần có hình ảnh lên trước (ảnh xếp theo mức độ quan trọng trong CMS)
