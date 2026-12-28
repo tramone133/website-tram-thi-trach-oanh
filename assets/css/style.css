@@ -380,3 +380,4 @@ html::before{background:linear-gradient(90deg,color-mix(in srgb,var(--paper) 80%
 @media(max-width:820px){.band h2,.band .cols > div:first-child h2{font-size:19px;padding:.55em 1em .6em}}
 .tag,.tag.ol{font-family:var(--sans);font-weight:600}
 .nav a[aria-current=page],.lang span.on,.btn.solid{font-weight:600}
+@media(min-width:961px){.nav{align-items:center}.nav a[aria-current=page]{padding:6px 14px;border-radius:999px;border-bottom:0}}
