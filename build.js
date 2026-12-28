@@ -311,7 +311,7 @@ ${body}
       ${esc(t(S, 'footer_line'))}<br>
       © <span id="year">${new Date().getFullYear()}</span> ${esc(NAME)}. ${L('Hình ảnh tác phẩm thuộc bản quyền tác giả.', 'All artwork images © the artist.')}
     </div>
-    <nav aria-label="${L('Liên kết chân trang', 'Footer links')}">${PAGES.map((h, i) => `<a href="${h}">${names[i]}</a>`).join(' ')} <a href="${other}">${EN() ? 'Tiếng Việt' : 'English'}</a></nav>
+    <nav aria-label="${L('Liên kết chân trang', 'Footer links')}">${PAGES.map((h, i) => `<a href="${h}"${i === 0 ? ' class="home"' : ''}>${names[i]}</a>`).join(' ')} ${sw.replace('class="lang"', 'class="lang foot-lang"')}</nav>
   </div>
 </footer>
 <script src="${PRE}assets/js/main.js"></script>
