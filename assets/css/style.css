@@ -364,3 +364,19 @@ html::before{background:linear-gradient(90deg,color-mix(in srgb,var(--paper) 80%
 :root{--leaf:#1d2b20;--leaf2:#2e4232}
 .band h2,.nav a[aria-current=page],.lang span.on{box-shadow:0 10px 24px -14px rgba(10,20,12,.7)}
 .filters button[aria-pressed=true],.btn.solid{background:linear-gradient(135deg,var(--leaf),var(--leaf2));border-color:var(--leaf);color:#fff}
+/* Dễ đọc trên nền ảnh: nhãn đặc màu, chữ phụ đậm hơn, lớp sáng phía phải dày hơn */
+.tag,.tag.ol{background:linear-gradient(135deg,var(--leaf),var(--leaf2));border:0;color:#fff;font-weight:500;letter-spacing:.02em;border-radius:4px;padding:5px 9px}
+:root{--muted:light-dark(#4a453d,#bdb6aa)}
+.timeline .d b{font-weight:600;color:var(--ink)}
+.timeline .y{color:var(--leaf)}
+.timeline li{border-bottom-color:color-mix(in srgb,var(--leaf) 18%,transparent)}
+@media(min-width:821px){html::before{background:linear-gradient(90deg,color-mix(in srgb,var(--paper) 82%,transparent) 0%,color-mix(in srgb,var(--paper) 74%,transparent) 55%,color-mix(in srgb,var(--paper) 50%,transparent) 100%)}}
+/* Khối màu thống nhất: xanh rêu đậm chuyển sắc nhẹ + ánh sáng mảnh, chữ không chân đậm (máy tính & điện thoại như nhau) */
+:root{--leaf:#17241b;--leaf2:#3b5442;--leaf-grad:linear-gradient(135deg,#132019 0%,#22352a 45%,#3b5442 100%)}
+.band h2,.nav a[aria-current=page],.lang span.on,.tag,.tag.ol,.btn.solid,.filters button[aria-pressed=true]{background:var(--leaf-grad);color:#fff}
+.band h2{font-family:var(--sans);font-weight:700;font-size:clamp(20px,2vw,27px);letter-spacing:.01em;line-height:1.25;padding:.55em 1.05em .6em;border-radius:10px;position:relative;overflow:hidden;box-shadow:0 12px 28px -14px rgba(10,20,12,.75),inset 0 1px 0 rgba(255,255,255,.12)}
+.band h2::after{content:"";position:absolute;inset:0;background:linear-gradient(115deg,transparent 35%,rgba(255,255,255,.10) 50%,transparent 65%);pointer-events:none}
+.band .cols > div:first-child h2{font-size:clamp(18px,1.7vw,23px)}
+@media(max-width:820px){.band h2,.band .cols > div:first-child h2{font-size:19px;padding:.55em 1em .6em}}
+.tag,.tag.ol{font-family:var(--sans);font-weight:600}
+.nav a[aria-current=page],.lang span.on,.btn.solid{font-weight:600}
