@@ -381,3 +381,12 @@ html::before{background:linear-gradient(90deg,color-mix(in srgb,var(--paper) 80%
 .tag,.tag.ol{font-family:var(--sans);font-weight:600}
 .nav a[aria-current=page],.lang span.on,.btn.solid{font-weight:600}
 @media(min-width:961px){.nav{align-items:center}.nav a[aria-current=page]{padding:6px 14px;border-radius:999px;border-bottom:0}}
+/* Điện thoại: đường phân tách sang giữa các mục (sự kiện, bài báo, ảnh) */
+@media(max-width:820px){
+  .timeline,.pubs{border-top:0}
+  .timeline li,.pubs li,.fields li{position:relative;padding-top:22px;padding-bottom:22px;border-bottom:0;background:linear-gradient(90deg,var(--leaf) 0 36px,color-mix(in srgb,var(--leaf) 22%,transparent) 36px 100%) left bottom/100% 1px no-repeat}
+  .timeline li:last-child,.pubs li:last-child,.fields li:last-child{background:none}
+  .timeline .y{font-family:var(--sans);font-size:14px;font-weight:700;letter-spacing:.06em;color:var(--leaf)}
+  .photos .photo{padding-bottom:22px;background:linear-gradient(90deg,var(--leaf) 0 36px,color-mix(in srgb,var(--leaf) 22%,transparent) 36px 100%) left bottom/100% 1px no-repeat}
+  .photos .photo:last-child{background:none;padding-bottom:0}
+}
