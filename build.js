@@ -309,6 +309,7 @@ ${body}
     <div>
       <a class="brand" href="index.html">${esc(NAME)}</a>
       ${esc(t(S, 'footer_line'))}<br>
+      ${footContact()}
       © <span id="year">${new Date().getFullYear()}</span> ${esc(NAME)}. ${L('Hình ảnh tác phẩm thuộc bản quyền tác giả.', 'All artwork images © the artist.')}
     </div>
     <nav aria-label="${L('Liên kết chân trang', 'Footer links')}">${PAGES.map((h, i) => `<a href="${h}"${i === 0 ? ' class="home"' : ''}>${names[i]}</a>`).join(' ')} ${sw.replace('class="lang"', 'class="lang foot-lang"')}</nav>
@@ -530,3 +531,24 @@ const urls = [...PAGES, ...EXTRA_PAGES()].flatMap(h => {
 fs.writeFileSync(path.join(OUT, 'sitemap.xml'), `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">\n${urls.join('\n')}\n</urlset>\n`);
 fs.writeFileSync(path.join(OUT, 'robots.txt'), `User-agent: *\nAllow: /\nDisallow: /admin/\nSitemap: ${SITE}/sitemap.xml\n`);
 console.log('Đã dựng xong website (tiếng Việt và tiếng Anh) vào thư mục dist/');
+
+// Chân trang: liên hệ qua email + biểu tượng Facebook/Zalo (không hiện số điện thoại)
+function footContact() {
+  const ic = {
+    mail: '<svg viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" d="M3.5 6.5h17v11h-17z"/><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" d="m3.8 7 8.2 6.2L20.2 7"/></svg>',
+    fb: '<svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M13.6 21v-7.6h2.6l.4-3h-3V8.5c0-.9.3-1.5 1.5-1.5h1.6V4.3c-.3 0-1.2-.1-2.3-.1-2.3 0-3.9 1.4-3.9 4v2.2H8v3h2.5V21z"/></svg>',
+    zalo: '<svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2.5C6.2 2.5 1.6 6.4 1.6 11.2c0 2.7 1.5 5.1 3.8 6.7l-.8 3.6 3.9-2.2c1.1.3 2.3.4 3.5.4 5.8 0 10.4-3.9 10.4-8.6S17.8 2.5 12 2.5z"/><text x="12" y="13.7" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-weight="700" font-size="7.4" fill="#fff" class="zt">Zalo</text></svg>'
+  };
+  // Zalo: số không xuất hiện trong chữ hay link; mã hóa, chỉ ghép lại khi bấm (main.js)
+  const zEnc = z => Buffer.from(String(z).replace(/\D/g, '').split('').reverse().join('')).toString('base64');
+  const zItem = z => z ? `<a class="soc js-zalo" href="#" data-z="${zEnc(z)}" aria-label="${L('Nhắn Zalo', 'Message on Zalo')}" title="${L('Nhắn Zalo', 'Message on Zalo')}">${ic.zalo}</a>` : item('', 'zalo', 'Zalo');
+  const item = (href, key, label, ext) => href
+    ? `<a class="soc" href="${esc(href)}"${ext ? ' target="_blank" rel="noopener"' : ''} aria-label="${esc(label)}" title="${esc(label)}">${ic[key]}</a>`
+    : `<span class="soc off" title="${esc(label)}: ${L('đang cập nhật', 'coming soon')}">${ic[key]}</span>`;
+  const mail = CONTACT.email || '';
+  return `<div class="foot-contact">
+        <span class="foot-k">${L('Liên hệ', 'Contact')}</span>
+        ${mail ? `<a class="foot-mail" href="mailto:${esc(mail)}">${ic.mail}<span>${esc(mail)}</span></a>` : ''}
+        <span class="foot-soc">${item(CONTACT.facebook, 'fb', 'Facebook', true)}${zItem(CONTACT.zalo)}</span>
+      </div>`;
+}

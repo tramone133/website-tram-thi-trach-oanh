@@ -423,3 +423,17 @@ h3{font-weight:600;letter-spacing:.01em}
 .site-foot nav a.foot-lang{padding:3px;gap:2px;min-height:38px;background:color-mix(in srgb,var(--leaf) 10%,var(--paper));color:inherit;border:1px solid color-mix(in srgb,var(--leaf) 35%,transparent);transform:none}
 .site-foot nav a.foot-lang:hover{background:color-mix(in srgb,var(--leaf) 10%,var(--paper));transform:none}
 .site-foot nav a.foot-lang span{padding:0 13px}
+/* Chân trang: khối liên hệ */
+.foot-contact{display:flex;flex-wrap:wrap;align-items:center;gap:10px 12px;margin:14px 0 12px}
+.foot-k{font-family:var(--display);font-weight:600;font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:#2f4a34}
+.foot-mail{display:inline-flex;align-items:center;gap:8px;min-height:38px;padding:6px 16px 6px 12px;border-radius:999px;background:var(--leaf-grad);color:#fff!important;text-decoration:none;font-family:var(--display);font-weight:500;font-size:14px;box-shadow:0 4px 10px -6px rgba(30,48,32,.6);transition:transform .2s,box-shadow .2s}
+.foot-mail svg{width:18px;height:18px}
+.foot-mail:hover{transform:translateY(-1px);box-shadow:0 7px 14px -7px rgba(30,48,32,.7)}
+.foot-soc{display:inline-flex;gap:8px}
+.soc{display:inline-grid;place-items:center;width:38px;height:38px;border-radius:50%;color:#2f4a34;background:color-mix(in srgb,var(--leaf) 12%,var(--paper));border:1px solid color-mix(in srgb,var(--leaf) 28%,transparent);box-shadow:0 3px 8px -5px rgba(30,48,32,.45);transition:background .2s,color .2s,transform .2s}
+.soc svg{width:20px;height:20px}
+a.soc:hover,a.soc:focus-visible{background:var(--leaf-grad);color:#fff;transform:translateY(-1px)}
+.soc.off{opacity:.45;cursor:default}
+@media (max-width:560px){.foot-mail span{font-size:13px}}
+a.soc:hover .zt,a.soc:focus-visible .zt{fill:#46644a}
+.js-zalo svg{width:26px;height:26px}

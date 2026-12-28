@@ -1375,6 +1375,14 @@ collections:
     label: Liên hệ
     file: content/contact.json
     fields:
+    - name: facebook
+      label: Link Facebook (để trống = chưa hiện)
+      widget: string
+      required: false
+    - name: zalo
+      label: Số Zalo (không hiện trên trang, chỉ dùng khi khách bấm biểu tượng)
+      widget: string
+      required: false
     - name: lead
       label: Câu dẫn
       widget: string

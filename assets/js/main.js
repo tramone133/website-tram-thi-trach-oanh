@@ -51,3 +51,11 @@
   const y = document.getElementById('year');
   if (y) y.textContent = new Date().getFullYear();
 }
+// Zalo: ghép link khi bấm để số điện thoại không nằm trên trang
+document.querySelectorAll('.js-zalo').forEach(function (a) {
+  a.addEventListener('click', function (e) {
+    e.preventDefault();
+    var n = atob(a.getAttribute('data-z')).split('').reverse().join('');
+    window.open('https://zalo.me/' + n, '_blank', 'noopener');
+  });
+});
