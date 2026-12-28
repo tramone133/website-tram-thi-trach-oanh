@@ -358,6 +358,13 @@ function build() {
   </div>
 </div></section>
 
+${has(TEACH.photos) ? `<section class="band"><div class="wrap">
+  <p class="kicker">${L('Giảng dạy · Teaching', 'Teaching · Giảng dạy')}</p>
+  <h2>${L('Hoạt động giảng dạy', 'Teaching activities')}</h2>
+  ${photoGrid(TEACH.photos)}
+  <p style="margin-top:36px"><a class="more" href="teaching.html">${L('Xem trang Giảng dạy và bài sinh viên', 'Teaching and student work')}</a></p>
+</div></section>` : ''}
+
 ${featured.length ? `<section class="band"><div class="wrap">
   <p class="kicker">${L('Tác phẩm tiêu biểu · Selected works', 'Selected works · Tác phẩm tiêu biểu')}</p>
   <h2>${L('Tranh in và bookart', 'Prints and bookart')}</h2>
@@ -388,7 +395,7 @@ ${section(!has(S.gallery), 'News', 'Hoạt động mới', 'Latest news', timeli
 <section class="band"><div class="wrap cols">
   <div>${ABOUT.image ? `<div class="plate portrait has-img"><img src="${img(ABOUT.image)}" alt="${esc(t(ABOUT, 'image_alt'))}"></div>` : `<div class="plate portrait"><div class="ph"><b>${L('Ảnh tác giả', 'Portrait')}</b>${L('đang cập nhật', 'coming soon')}</div></div>`}</div>
   <div>
-    <h2>${esc(NAME)}</h2>
+    <h2>${L('TS. ', 'Dr. ')}${esc(NAME)}</h2>
     ${paras(t(ABOUT, 'bio_lead'), 'lead')}
     ${paras(t(ABOUT, 'bio'))}
     ${has(t(ABOUT, 'origin')) ? `<p class="muted">${esc(t(ABOUT, 'origin'))}</p>` : ''}
