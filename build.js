@@ -80,6 +80,20 @@ const sqGrid = g => (g.photos || []).filter(p => p.image).map((p, i) => { const 
 // Thẻ học phần dạng album: ảnh bìa lấy từ bài sinh viên (hoặc ảnh bìa riêng), bấm để xem bài
 // Lưới "hàng đều": ảnh trong cùng một hàng cao bằng nhau, chiều rộng theo tỷ lệ ảnh, hiện trọn không cắt
 const rowGrid = g => (g.photos || []).filter(p => p.image).map((p, i) => { const a = has(t(p, 'title')) ? t(p, 'title') : `${t(g, 'course')} – ${L('bài', 'work')} ${i + 1}`; const s = imgSize(p.image); const r = s ? +(s.w / s.h).toFixed(4) : 1; return `<figure class="jr reveal" style="flex:${r} ${r} ${(r * 260).toFixed(1)}px;--r:${r}"><button type="button" class="zoom" style="aspect-ratio:${s ? `${s.w}/${s.h}` : '1'}" aria-label="${ZOOM()}${esc(a)}"><img src="${img(p.image)}" alt="${esc(a)}"${s ? ` width="${s.w}" height="${s.h}"` : ''} loading="lazy"></button></figure>`; }).join('') + '<span class="jr-fill" aria-hidden="true"></span>';
+// Nền trang chủ: các đường vân mảnh như nét khắc gỗ / khắc đồng, chuyển động rất chậm
+const heroArt = () => {
+  const lines = [];
+  for (let i = 0; i < 34; i++) {
+    const y0 = 40 + i * 26, a = 18 + (i % 7) * 4, ph = i * 0.55;
+    let d = `M -40 ${y0.toFixed(1)}`;
+    for (let x = 0; x <= 1640; x += 40) {
+      const y = y0 + Math.sin(x / 210 + ph) * a + Math.sin(x / 90 + i) * 4 + Math.cos(x / 520 - i * 0.3) * 30;
+      d += ` L ${x} ${y.toFixed(1)}`;
+    }
+    lines.push(`<path d="${d}" style="--i:${i}"/>`);
+  }
+  return `<div class="hero-bg" aria-hidden="true"><span class="blob b1"></span><span class="blob b2"></span><span class="blob b3"></span><svg class="hero-lines" viewBox="0 0 1600 960" preserveAspectRatio="xMidYMid slice">${lines.join('')}</svg><span class="grain"></span></div>`;
+};
 const courseCard = c => {
   const g = swGroups().find(x => x.course.trim() === String(c.vi || '').trim());
   const ps = g ? (g.photos || []).filter(p => p.image) : [];
@@ -323,18 +337,18 @@ function build() {
   /* ---------- TRANG CHỦ ---------- */
   const featured = (WORKS.items || []).filter(w => w.featured).slice(0, 8);
   const HF = S.home_feature || {};
-  page('index.html', t(S.seo, 'home_title'), t(S.seo, 'home_desc'), `<section class="wrap hero">
-  <div>
+  page('index.html', t(S.seo, 'home_title'), t(S.seo, 'home_desc'), `<div class="hero-band">${heroArt()}<section class="wrap hero">
+  <div class="hero-text">
     <p class="kicker">${esc(t(S, 'kicker'))}</p>
     <h1>${esc(NAME)}</h1>
     <p class="roles">${(S.roles || []).map(r => `<span>${esc(r)}</span>`).join('')}</p>
     ${paras(t(S, 'intro'), 'lead')}
     <div class="btns"><a class="btn solid" href="artworks.html">${L('Xem tác phẩm', 'View artworks')}</a><a class="btn" href="research.html">${L('Nghiên cứu & công bố', 'Research & publications')}</a></div>
   </div>
-  ${S.portrait ? `<div class="plate portrait has-img"><img src="${img(S.portrait)}" alt="${esc(t(S, 'portrait_alt'))}"></div>` : `<div class="plate portrait"><div class="ph"><b>${L('Ảnh chân dung', 'Portrait')}</b>${L('đang cập nhật', 'coming soon')}</div></div>`}
-</section>
+  ${S.portrait ? `<div class="hero-portrait"><div class="plate portrait has-img"><img src="${img(S.portrait)}" alt="${esc(t(S, 'portrait_alt'))}" fetchpriority="high"></div></div>` : `<div class="plate portrait"><div class="ph"><b>${L('Ảnh chân dung', 'Portrait')}</b>${L('đang cập nhật', 'coming soon')}</div></div>`}
+</section><a class="hero-cue" href="#ba-vai-tro" aria-label="${L('Cuộn xuống', 'Scroll down')}"><span></span></a></div>
 
-<section class="band tint"><div class="wrap">
+<section id="ba-vai-tro" class="band tint"><div class="wrap">
   <p class="kicker">${L('Ba vai trò · Three practices', 'Three practices · Ba vai trò')}</p>
   <h2>${esc(t(S, 'roles_heading'))}</h2>
   <div class="roles-grid">
