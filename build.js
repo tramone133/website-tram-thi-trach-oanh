@@ -370,10 +370,10 @@ ${(has(TEACH.training_photos) || has(RES.conference_photos)) ? `<section class="
   <p class="kicker">${L('Hoạt động nổi bật · Highlights', 'Highlights · Hoạt động nổi bật')}</p>
   <h2>${L('Hoạt động chuyên môn nổi bật', 'Professional highlights')}</h2>
   ${has(TEACH.training_photos) ? `<h3 class="hl-sub">${L('Báo cáo viên tập huấn sách giáo khoa và bồi dưỡng giáo viên phổ thông', 'Textbook training and teacher development (trainer)')}</h3>
-  ${photoGrid(TEACH.training_photos)}
+  ${photoGrid(TEACH.training_photos.filter(p => p.home !== false))}
   <p class="hl-more"><a class="more" href="teaching.html">${L('Xem chi tiết ở trang Giảng dạy', 'Details on the Teaching page')}</a></p>` : ''}
   ${has(RES.conference_photos) ? `<h3 class="hl-sub">${L('Hội thảo khoa học trong nước và quốc tế', 'National and international conferences')}</h3>
-  ${photoGrid(RES.conference_photos)}
+  ${photoGrid(RES.conference_photos.filter(p => p.home !== false))}
   <p class="hl-more"><a class="more" href="research.html">${L('Xem chi tiết ở trang Nghiên cứu', 'Details on the Research page')}</a></p>` : ''}
 </div></section>` : ''}
 
