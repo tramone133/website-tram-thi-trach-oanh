@@ -366,13 +366,16 @@ ${has(TEACH.photos) ? `<section class="band"><div class="wrap">
   <p style="margin-top:36px"><a class="more" href="teaching.html">${L('Xem trang Giảng dạy và bài sinh viên', 'Teaching and student work')}</a></p>
 </div></section>` : ''}
 
-${featured.length ? `<section class="band"><div class="wrap">
-  <p class="kicker">${L('Tác phẩm tiêu biểu · Selected works', 'Selected works · Tác phẩm tiêu biểu')}</p>
-  <h2>${L('Tranh in và bookart', 'Prints and bookart')}</h2>
-  <div class="gallery">${featured.map(workFig).join('\n')}</div>
-  <p style="margin-top:36px"><a class="more" href="artworks.html">${L('Toàn bộ tác phẩm, triển lãm và giải thưởng', 'All artworks, exhibitions and awards')}</a></p>
-</div></section>
-${lb}` : ''}
+${(has(TEACH.training_photos) || has(RES.conference_photos)) ? `<section class="band tint"><div class="wrap">
+  <p class="kicker">${L('Hoạt động nổi bật · Highlights', 'Highlights · Hoạt động nổi bật')}</p>
+  <h2>${L('Hoạt động chuyên môn nổi bật', 'Professional highlights')}</h2>
+  ${has(TEACH.training_photos) ? `<h3 class="hl-sub">${L('Báo cáo viên tập huấn sách giáo khoa và bồi dưỡng giáo viên phổ thông', 'Textbook training and teacher development (trainer)')}</h3>
+  ${photoGrid(TEACH.training_photos)}
+  <p class="hl-more"><a class="more" href="teaching.html">${L('Xem chi tiết ở trang Giảng dạy', 'Details on the Teaching page')}</a></p>` : ''}
+  ${has(RES.conference_photos) ? `<h3 class="hl-sub">${L('Hội thảo khoa học trong nước và quốc tế', 'National and international conferences')}</h3>
+  ${photoGrid(RES.conference_photos)}
+  <p class="hl-more"><a class="more" href="research.html">${L('Xem chi tiết ở trang Nghiên cứu', 'Details on the Research page')}</a></p>` : ''}
+</div></section>` : ''}
 
 ${has(S.highlights) ? `<section class="band tint"><div class="wrap">
   <p class="kicker">${L('Thành tựu nổi bật · Highlights', 'Highlights · Thành tựu nổi bật')}</p>
@@ -386,7 +389,16 @@ ${HF.image ? `<section class="band"><div class="wrap feature">
 
 ${has(S.gallery) ? section(true, 'Highlights in pictures', 'Hình ảnh nổi bật', 'Highlights in pictures', `${photoGrid(S.gallery)}`, true) : ''}
 
-${section(!has(S.gallery), 'News', 'Hoạt động mới', 'Latest news', timeline((NEWS.items || []).map(n => row(n)), { olive: true }))}`, { ld: true });
+${section(!has(S.gallery), 'News', 'Hoạt động mới', 'Latest news', timeline((NEWS.items || []).map(n => row(n)), { olive: true }))}
+
+${featured.length ? `<section class="band tint"><div class="wrap">
+  <p class="kicker">${L('Tác phẩm tiêu biểu · Selected works', 'Selected works · Tác phẩm tiêu biểu')}</p>
+  <h2>${L('Tranh in và bookart', 'Prints and bookart')}</h2>
+  <div class="gallery">${featured.map(workFig).join('\n')}</div>
+  <p style="margin-top:36px"><a class="more" href="artworks.html">${L('Toàn bộ tác phẩm, triển lãm và giải thưởng', 'All artworks, exhibitions and awards')}</a></p>
+</div></section>
+${lb}` : ''}
+`, { ld: true });
 
   /* ---------- GIỚI THIỆU ---------- */
   page('about.html', L(`Giới thiệu – ${NAME} | Tiểu sử, đào tạo, công tác`, `About – Dr. ${NAME} | Biography, education, career`),

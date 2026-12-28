@@ -457,3 +457,6 @@ a.soc.js-zalo:hover .zt{fill:#0068ff}
 .float-soc .soc.mail{background:var(--leaf-grad);color:#fff;border-color:transparent}
 @media (max-width:700px){.float-soc{right:10px;top:auto;bottom:18px;transform:translate(70px,0)}.float-soc.show{transform:none}.float-soc .soc{width:44px;height:44px}}
 @media print{.float-soc{display:none}}
+.hl-sub{margin:34px 0 16px}
+.hl-sub:first-of-type{margin-top:8px}
+.hl-more{margin:22px 0 10px}
