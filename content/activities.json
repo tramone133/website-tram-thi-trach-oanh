@@ -1,0 +1,487 @@
+{
+  "workshops": [
+    {
+      "date": "05/2019",
+      "title": "Trại sáng tác các tác phẩm nghệ thuật về nhạc sỹ Trịnh Công Sơn",
+      "detail": "Đại học Huế. Tham gia với tư cách giảng viên Trường Đại học Nghệ thuật, Đại học Huế.",
+      "tag": "Trại sáng tác",
+      "title_en": "Art creation camp on the composer Trịnh Công Sơn",
+      "detail_en": "Hue University. Participated as a lecturer of the University of Arts – Hue University.",
+      "tag_en": "Art camp"
+    },
+    {
+      "date": "10/2018",
+      "title": "Cuộc thi Tìm kiếm tài năng khởi nghiệp đổi mới sáng tạo vùng Duyên hải miền Trung và Tây Nguyên năm 2018",
+      "detail": "Dự án nhóm “Xây dựng thương hiệu Home Art – Chuyên cung cấp quà lưu niệm, quà tặng, sản phẩm trang trí nghệ thuật”. Sở Khoa học và Công nghệ tỉnh Thừa Thiên Huế.",
+      "tag": "Sáng tạo – khởi nghiệp",
+      "title_en": "Innovative Start-up Talent Search, Central Coast and Central Highlands 2018",
+      "detail_en": "Team project “Building the Home Art brand – souvenirs, gifts and decorative art products”. Thua Thien Hue Department of Science and Technology.",
+      "tag_en": "Innovation & start-up"
+    },
+    {
+      "date": "10/2014",
+      "title": "Workshop Đồ họa in với nghệ sĩ Benjamin Badock (Leipzig, Đức)",
+      "detail": "20–24/10/2014, Viện Goethe tại Việt Nam và Trường Đại học Nghệ thuật Huế.",
+      "tag": "Printmaking",
+      "title_en": "Printmaking workshop with artist Benjamin Badock (Leipzig, Germany)",
+      "detail_en": "20–24/10/2014, Goethe-Institut Vietnam and the Hue University of Arts.",
+      "tag_en": "Printmaking"
+    },
+    {
+      "date": "06/2014",
+      "title": "Workshop Đồ họa Huế lần 2 – The 2nd Hue Printmaking Workshop",
+      "detail": "Trại sáng tác Đồ họa và triển lãm “Đồ họa không giới hạn”, 20–30/6/2014, Huế.",
+      "tag": "Printmaking",
+      "title_en": "The 2nd Hue Printmaking Workshop",
+      "detail_en": "Printmaking camp and exhibition “Đồ họa không giới hạn” (More graphics, less limit), 20–30/6/2014, Hue.",
+      "tag_en": "Printmaking"
+    },
+    {
+      "date": "04/2014",
+      "title": "Tập huấn Kỹ thuật Blue print và Hybrid print",
+      "detail": "23–25/4/2014, Trường Đại học Nghệ thuật – Đại học Huế.",
+      "tag": "Printmaking",
+      "title_en": "Training in blue print and hybrid print techniques",
+      "detail_en": "23–25/4/2014, University of Arts – Hue University.",
+      "tag_en": "Printmaking"
+    },
+    {
+      "date": "03/2014",
+      "title": "Calligraphy Workshop – Chương trình tập huấn về Nghệ thuật Chữ",
+      "detail": "9–15/3/2014, với nghệ sĩ thư pháp Margaret Shepherd, Trường Đại học Nghệ thuật – Đại học Huế.",
+      "tag": "Nghệ thuật chữ",
+      "title_en": "Calligraphy Workshop – training programme in lettering art",
+      "detail_en": "9–15/3/2014, with calligrapher Margaret Shepherd, University of Arts – Hue University.",
+      "tag_en": "Lettering"
+    },
+    {
+      "date": "11/2012",
+      "title": "Workshop “Woodcut in the Digital Age” – Khắc gỗ trong thời đại số",
+      "detail": "5–9/11/2012, Huế. Viện Goethe Việt Nam và Trường Đại học Nghệ thuật Huế tổ chức trong dự án Viện Mở châu Âu (Open Academy Europe).",
+      "tag": "Printmaking",
+      "title_en": "Workshop “Woodcut in the Digital Age”",
+      "detail_en": "5–9/11/2012, Hue. Organised by Goethe-Institut Vietnam and the Hue University of Arts within the Open Academy Europe project.",
+      "tag_en": "Printmaking"
+    },
+    {
+      "date": "2011",
+      "title": "Workshop Đồ họa Huế lần 1 – The 1st Hue Printmaking Workshop",
+      "detail": "29/8 – 17/9/2011, Trường Đại học Nghệ thuật – ĐH Huế & New Space Arts Foundation, kèm triển lãm “Make your signs, create your life”.",
+      "tag": "Printmaking",
+      "title_en": "The 1st Hue Printmaking Workshop",
+      "detail_en": "29/8 – 17/9/2011, University of Arts – Hue University & New Space Arts Foundation, with the exhibition “Make your signs, create your life”.",
+      "tag_en": "Printmaking"
+    },
+    {
+      "date": "05/2011",
+      "title": "Hướng dẫn trẻ em vẽ tranh chủ đề “Trẻ em với văn hóa giao thông lần 2”",
+      "detail": "Dành cho trẻ em ở các CLB Tình thương Thành phố Huế. Giấy khen của Hội Sinh viên Trường Đại học Nghệ thuật.",
+      "tag": "Cộng đồng",
+      "title_en": "Teaching children to draw on the theme “Children and Traffic Culture 2”",
+      "detail_en": "For children at the Tình thương (Compassion) clubs in Hue City. Certificate of merit from the Student Association of the Hue University of Arts.",
+      "tag_en": "Community"
+    }
+  ],
+  "conferences": [],
+  "press": [
+    {
+      "date": "14/10/2026",
+      "type": "Báo điện tử",
+      "title": "Triển lãm mỹ thuật “Duyên Sắc Ba Miền”",
+      "outlet": "Danang Fantasticity (danangfantasticity.com) · giới thiệu tác phẩm “Tứ duyên hòa sắc”",
+      "url": "https://danangfantasticity.com/trien-lam-my-thuat-duyen-sac-ba-mien",
+      "type_en": "Online newspaper",
+      "title_en": "Fine art exhibition “Duyên Sắc Ba Miền”",
+      "outlet_en": "Danang Fantasticity (danangfantasticity.com) · featuring the work “Tứ duyên hòa sắc”"
+    },
+    {
+      "date": "28/09/2026",
+      "type": "Báo điện tử",
+      "title": "TP Đà Nẵng: Trao Giải thưởng Huỳnh Thúc Kháng",
+      "outlet": "Báo Sài Gòn Giải Phóng (sggp.org.vn), tác giả Nguyễn Cường",
+      "url": "https://www.sggp.org.vn/tp-da-nang-trao-giai-thuong-huynh-thuc-khang-post873786.html",
+      "type_en": "Online newspaper",
+      "title_en": "Da Nang City presents the Huỳnh Thúc Kháng Award",
+      "outlet_en": "Sài Gòn Giải Phóng (sggp.org.vn), by Nguyễn Cường"
+    },
+    {
+      "date": "17–18/08/2024",
+      "type": "Truyền hình",
+      "title": "Tọa đàm “Sáng tạo Văn học Nghệ thuật thời đại trí tuệ nhân tạo”",
+      "outlet": "Đài Phát thanh – Truyền hình Đà Nẵng · khách mời tọa đàm · phát sóng Da Nang TV1 (15:15 ngày 17/8/2024; 10:15 ngày 18/8/2024) và Da Nang TV2 (20:50 ngày 18/8/2024)",
+      "url": "",
+      "type_en": "Television",
+      "title_en": "Literary and Artistic Creation in the Age of Artificial Intelligence",
+      "outlet_en": "Da Nang Radio and Television · panel guest · aired on Da Nang TV1 (15:15, 17/8/2024; 10:15, 18/8/2024) and Da Nang TV2 (20:50, 18/8/2024)"
+    },
+    {
+      "date": "24/03/2016",
+      "type": "Báo điện tử",
+      "title": "Chạm vào giấc mơ đồ họa sắp đặt…",
+      "outlet": "Báo Đà Nẵng (baodanang.vn), chuyên mục Xã hội, tác giả Song Anh",
+      "url": "https://baodanang.vn/cham-vao-giac-mo-do-hoa-sap-dat-3105734.html",
+      "type_en": "Online newspaper",
+      "title_en": "Touching the dream of installation printmaking…",
+      "outlet_en": "Báo Đà Nẵng (baodanang.vn), Society section, by Song Anh"
+    },
+    {
+      "date": "14/01/2016",
+      "type": "Báo điện tử",
+      "title": "Quảng Nam đoạt 3 giải thưởng Văn học - nghệ thuật Việt Nam",
+      "outlet": "Báo Đà Nẵng (baodanang.vn), tác giả Hà An · về tác phẩm “Âm vang sóng biển”",
+      "url": "https://baodanang.vn/quang-nam-doat-3-giai-thuong-van-hoc-nghe-thuat-viet-nam-3031744.html",
+      "type_en": "Online newspaper",
+      "title_en": "Quang Nam wins 3 Vietnam Literature and Arts Awards",
+      "outlet_en": "Báo Đà Nẵng (baodanang.vn), by Hà An · on the work “Âm vang sóng biển” (Echoes of the Waves)"
+    },
+    {
+      "date": "—",
+      "type": "Truyền hình",
+      "title": "Tọa đàm “Họa sĩ trẻ”",
+      "outlet": "Đài Phát thanh – Truyền hình Đà Nẵng · khách mời tọa đàm · thời gian phát sóng: đang cập nhật",
+      "url": "",
+      "type_en": "Television",
+      "title_en": "Young Artists",
+      "outlet_en": "Da Nang Radio and Television · panel guest · broadcast date: to be updated"
+    }
+  ],
+  "photos": [
+    {
+      "image": "/assets/img/uploads/clmtv-2016-trao-giai-hoa-sy-tre.jpg",
+      "title": "Nhận Giải thưởng Họa sỹ trẻ (Young Artists Award)",
+      "detail": "Triển lãm Nghệ thuật đương đại CLMTV 2016, Mahasarakham University, Thái Lan",
+      "title_en": "Receiving the Young Artists Award",
+      "detail_en": "CLMTV Contemporary Art Exhibition 2016, Mahasarakham University, Thailand"
+    },
+    {
+      "image": "/assets/img/uploads/clmtv-2016-cac-tac-gia-doat-giai-tren-san-khau.jpg",
+      "title": "Các tác giả đoạt giải trên sân khấu CLMTV Contemporary Art 2016",
+      "detail": "Trầm Thị Trạch Oanh cầm kỷ niệm chương Giải thưởng Họa sỹ trẻ · Mahasarakham University, Thái Lan, 02/2016",
+      "title_en": "Award winners on stage at CLMTV Contemporary Art 2016",
+      "detail_en": "Trầm Thị Trạch Oanh holding her Young Artists Award plaque · Mahasarakham University, Thailand, February 2016"
+    },
+    {
+      "image": "/assets/img/uploads/2026-hanoi-miniprints-4-banner.jpg",
+      "title": "Triển lãm Quốc tế Hanoi Miniprints lần thứ 4 – 2026",
+      "detail": "Trường Đại học Mỹ thuật Việt Nam, Hà Nội, 18–27/12/2026",
+      "title_en": "The 4th Hanoi Miniprints International Exhibition 2026",
+      "detail_en": "Vietnam University of Fine Arts, Hanoi, 18–27 December 2026"
+    },
+    {
+      "image": "/assets/img/uploads/2016-trien-lam-do-hoa-asean-le-khai-mac.jpg",
+      "title": "Lễ khai mạc và trao giải Cuộc thi và Triển lãm Tranh Đồ họa ASEAN lần thứ 2 – Việt Nam 2016",
+      "detail": "Hà Nội, 14/12/2016",
+      "title_en": "Opening and awards ceremony, 2nd ASEAN Graphic Arts Competition and Exhibition – Viet Nam 2016",
+      "detail_en": "Hanoi, 14 December 2016"
+    },
+    {
+      "image": "/assets/img/uploads/2016-trien-lam-do-hoa-asean-ben-tac-pham.jpg",
+      "title": "Tại phòng trưng bày Triển lãm Tranh Đồ họa ASEAN lần thứ 2",
+      "detail": "Hà Nội, 12/2016",
+      "title_en": "In the gallery of the 2nd ASEAN Graphic Arts Exhibition",
+      "detail_en": "Hanoi, December 2016"
+    },
+    {
+      "image": "/assets/img/uploads/2023-ewv-14-ap-phich.jpg",
+      "title": "Áp phích Triển lãm Mỹ thuật Quốc tế EWV lần thứ 14 “Sống cùng di sản”",
+      "detail": "Engaging with Vietnam, 1–6/8/2023",
+      "title_en": "Poster of the 14th EWV International Fine Arts Exhibition “Living with Heritage”",
+      "detail_en": "Engaging with Vietnam, 1–6 August 2023"
+    },
+    {
+      "image": "/assets/img/uploads/2023-ewv-14-cac-tac-gia-tham-du.jpg",
+      "title": "Cùng các tác giả tham dự Triển lãm Mỹ thuật Quốc tế EWV lần thứ 14",
+      "detail": "Engaging with Vietnam, 8/2023",
+      "title_en": "With fellow participating artists, 14th EWV International Fine Arts Exhibition",
+      "detail_en": "Engaging with Vietnam, August 2023"
+    },
+    {
+      "image": "/assets/img/uploads/clmtv-2016-hoi-thao-15-nghe-si-asean.jpg",
+      "title": "Bên áp phích Hội thảo 15 nghệ sĩ ASEAN – CLMTV 15 Artist Awards",
+      "detail": "“Nhìn lại, hướng tới: Nghệ thuật đương đại CLMTV” (Campuchia, Lào, Myanmar, Thái Lan, Việt Nam) · Thái Lan, 2016",
+      "title_en": "Beside the poster of the seminar of 15 ASEAN artists – CLMTV 15 Artist Awards",
+      "detail_en": "“Looking back, looking forward: CLMTV contemporary art” (Cambodia, Laos, Myanmar, Thailand, Vietnam) · Thailand, 2016"
+    },
+    {
+      "image": "/assets/img/uploads/clmtv-2016-ap-phich-msu-art-world-day.jpg",
+      "title": "Áp phích MSU Art World Day 2016 – CLMTV Artist Awards 2016",
+      "detail": "15–17/02/2016, Faculty of Fine and Applied Arts, Mahasarakham University, Thái Lan",
+      "title_en": "Poster: MSU Art World Day 2016 – CLMTV Artist Awards 2016",
+      "detail_en": "15–17/02/2016, Faculty of Fine and Applied Arts, Mahasarakham University, Thailand"
+    },
+    {
+      "image": "/assets/img/uploads/2015-huy-chuong-bac-hoi-thi-tai-nang-tre.jpg",
+      "title": "Nhận Huy chương Bạc – Hội thi Tài năng trẻ học sinh, sinh viên các trường Văn hóa Nghệ thuật, Thể dục thể thao và Du lịch lần thứ II",
+      "detail": "Triển lãm Mỹ thuật của Hội thi, Bộ Văn hóa, Thể thao và Du lịch, 2015",
+      "title_en": "Receiving the Silver Medal – 2nd Young Talent Contest for Students of Culture, Arts, Sports and Tourism Schools",
+      "detail_en": "Fine arts exhibition of the contest, Ministry of Culture, Sports and Tourism, 2015"
+    },
+    {
+      "image": "/assets/img/uploads/2026-duyen-sac-ba-mien-nhan-chung-nhan.jpg",
+      "title": "Các họa sĩ tham gia Triển lãm mỹ thuật “Duyên Sắc Ba Miền” nhận chứng nhận",
+      "detail": "Bảo tàng Mỹ thuật Đà Nẵng, 10/2026",
+      "title_en": "Participating artists receive certificates at the fine art exhibition “Duyên Sắc Ba Miền”",
+      "detail_en": "Da Nang Museum of Fine Arts, October 2026"
+    },
+    {
+      "image": "/assets/img/uploads/2026-trien-lam-sac-mau-dat-quang-ap-phich.jpg",
+      "title": "Áp phích Triển lãm Mỹ thuật “Sắc Màu Đất Quảng”",
+      "detail": "Bảo tàng Mỹ thuật Đà Nẵng, 15/4/2026",
+      "title_en": "Poster: art exhibition “Sắc Màu Đất Quảng” (Colors of Quang Region)",
+      "detail_en": "Da Nang Fine Arts Museum, 15 April 2026"
+    },
+    {
+      "image": "/assets/img/uploads/2023-my-thuat-tre-da-nang-khai-mac.jpg",
+      "title": "Khai mạc Triển lãm “Mỹ thuật trẻ – Đà Nẵng 2023”",
+      "detail": "Bảo tàng Mỹ thuật Đà Nẵng, 31/8/2023",
+      "title_en": "Opening of the exhibition “Young Art – Da Nang 2023”",
+      "detail_en": "Da Nang Museum of Fine Arts, 31 August 2023"
+    },
+    {
+      "image": "/assets/img/uploads/2023-my-thuat-tre-da-nang-phat-bieu-khai-mac.jpg",
+      "title": "Phát biểu tại Lễ khai mạc Triển lãm “Mỹ thuật trẻ – Đà Nẵng 2023”",
+      "detail": "Bảo tàng Mỹ thuật Đà Nẵng, 31/8/2023",
+      "title_en": "Speaking at the opening of the exhibition “Young Art – Da Nang 2023”",
+      "detail_en": "Da Nang Museum of Fine Arts, 31 August 2023"
+    },
+    {
+      "image": "/assets/img/uploads/2023-my-thuat-tre-da-nang-phong-trung-bay.jpg",
+      "title": "Không gian Triển lãm “Mỹ thuật trẻ – Đà Nẵng 2023”",
+      "detail": "Bảo tàng Mỹ thuật Đà Nẵng, 31/8 – 12/9/2023",
+      "title_en": "Inside the exhibition “Young Art – Da Nang 2023”",
+      "detail_en": "Da Nang Museum of Fine Arts, 31/8 – 12/9/2023"
+    },
+    {
+      "image": "/assets/img/uploads/2023-my-thuat-tre-da-nang-khach-tham-quan.jpg",
+      "title": "Khách tham quan tại Triển lãm “Mỹ thuật trẻ – Đà Nẵng 2023”",
+      "detail": "Tác giả trẻ Đà Nẵng – Huế – Quảng Nam · Bảo tàng Mỹ thuật Đà Nẵng, 2023",
+      "title_en": "Visitors at the exhibition “Young Art – Da Nang 2023”",
+      "detail_en": "Young artists from Da Nang – Hue – Quang Nam · Da Nang Museum of Fine Arts, 2023"
+    },
+    {
+      "image": "/assets/img/uploads/2022-festival-sap-dat-moi-truong-bien-hoi-an.jpg",
+      "title": "Áp phích Festival Nghệ thuật sắp đặt Môi trường biển Hội An 2022",
+      "detail": "22–24/12/2022, Làng chài Tân Thành, Cẩm An, Hội An",
+      "title_en": "Poster: Installation Art for Marine Environment Festival, Hội An 2022",
+      "detail_en": "22–24 December 2022, Tân Thành fishing village, Cẩm An, Hội An"
+    }
+  ],
+  "certificates": [
+    {
+      "image": "/assets/img/chung-nhan/2019-giay-khen-dau-an-cuoc-doi-sac-son.jpg",
+      "title": "Giấy khen – Triển lãm “Dấu ấn một cuộc đời sắc son…”",
+      "detail": "Đảng ủy Trường ĐH Nghệ thuật, 16/5/2019",
+      "title_en": "Certificate of merit – exhibition “Dấu ấn một cuộc đời sắc son…”",
+      "detail_en": "Party Committee, Hue University of Arts, 16/5/2019"
+    },
+    {
+      "image": "/assets/img/chung-nhan/2019-trai-sang-tac-trinh-cong-son.jpg",
+      "title": "Chứng nhận – Trại sáng tác về nhạc sỹ Trịnh Công Sơn",
+      "detail": "Đại học Huế, 11/5/2019",
+      "title_en": "Certificate – art creation camp on Trịnh Công Sơn",
+      "detail_en": "Hue University, 11/5/2019"
+    },
+    {
+      "image": "/assets/img/chung-nhan/2018-trien-lam-thao-moc.jpg",
+      "title": "Chứng nhận tham dự Triển lãm “Thảo mộc”",
+      "detail": "Huế, 10/2018",
+      "title_en": "Certificate of participation – exhibition “Thảo mộc”",
+      "detail_en": "Hue, 10/2018"
+    },
+    {
+      "image": "/assets/img/chung-nhan/2018-khoi-nghiep-home-art.jpg",
+      "title": "Giấy chứng nhận – Cuộc thi Tìm kiếm tài năng khởi nghiệp đổi mới sáng tạo 2018",
+      "detail": "Sở KH&CN Thừa Thiên Huế, 13/10/2018",
+      "title_en": "Certificate – Innovative Start-up Talent Search 2018",
+      "detail_en": "Thua Thien Hue Department of Science and Technology, 13/10/2018"
+    },
+    {
+      "image": "/assets/img/chung-nhan/2015-giao-mua-3.jpg",
+      "title": "Chứng nhận – Triển lãm Mỹ thuật Sinh viên, tác phẩm “Giao mùa 3”",
+      "detail": "Trường ĐH Nghệ thuật – ĐH Huế, 25/3/2015",
+      "title_en": "Certificate – Student Fine Arts Exhibition, work “Giao mùa 3”",
+      "detail_en": "Hue University of Arts, 25/3/2015"
+    },
+    {
+      "image": "/assets/img/chung-nhan/2014-workshop-benjamin-badock.jpg",
+      "title": "Chứng chỉ – Workshop Đồ họa in với Benjamin Badock",
+      "detail": "Viện Goethe & ĐH Nghệ thuật Huế, 24/10/2014",
+      "title_en": "Diploma – printmaking workshop with Benjamin Badock",
+      "detail_en": "Goethe-Institut & Hue University of Arts, 24/10/2014"
+    },
+    {
+      "image": "/assets/img/chung-nhan/2014-workshop-do-hoa-hue-2.jpg",
+      "title": "Chứng nhận – Workshop Đồ họa Huế lần 2",
+      "detail": "Huế, 6/2014",
+      "title_en": "Certificate – The 2nd Hue Printmaking Workshop",
+      "detail_en": "Hue, 6/2014"
+    },
+    {
+      "image": "/assets/img/chung-nhan/2014-blue-print-hybrid-print.jpg",
+      "title": "Chứng nhận – Tập huấn Blue print và Hybrid print",
+      "detail": "Trường ĐH Nghệ thuật – ĐH Huế, 4/2014",
+      "title_en": "Certificate – blue print and hybrid print training",
+      "detail_en": "Hue University of Arts, 4/2014"
+    },
+    {
+      "image": "/assets/img/chung-nhan/2014-calligraphy-workshop.jpg",
+      "title": "Chứng nhận – Calligraphy Workshop",
+      "detail": "Trường ĐH Nghệ thuật – ĐH Huế, 3/2014",
+      "title_en": "Certificate – Calligraphy Workshop",
+      "detail_en": "Hue University of Arts, 3/2014"
+    },
+    {
+      "image": "/assets/img/chung-nhan/2014-giao-mua-1.jpg",
+      "title": "Chứng nhận – Triển lãm Tranh – Tượng, tác phẩm “Giao mùa 1”",
+      "detail": "Trường ĐH Nghệ thuật – ĐH Huế, 8/1/2014",
+      "title_en": "Certificate – Painting and Sculpture Exhibition, work “Giao mùa 1”",
+      "detail_en": "Hue University of Arts, 8/1/2014"
+    },
+    {
+      "image": "/assets/img/chung-nhan/2013-tranh-co-dong-moi-truong.jpg",
+      "title": "Chứng nhận – Triển lãm Tranh cổ động Ngày Môi trường thế giới",
+      "detail": "Thừa Thiên Huế, 6/2013",
+      "title_en": "Certificate – World Environment Day poster exhibition",
+      "detail_en": "Thua Thien Hue, 6/2013"
+    },
+    {
+      "image": "/assets/img/chung-nhan/2013-trien-lam-9-1-toc-may.jpg",
+      "title": "Giấy chứng nhận – Triển lãm Mỹ thuật “9/1”, tác phẩm “Tóc mây”",
+      "detail": "BCH Đoàn Trường ĐH Nghệ thuật, 1/2013",
+      "title_en": "Certificate – fine art exhibition “9/1”, work “Tóc mây”",
+      "detail_en": "Youth Union, Hue University of Arts, 1/2013"
+    },
+    {
+      "image": "/assets/img/chung-nhan/2012-woodcut-in-the-digital-age.jpg",
+      "title": "Chứng chỉ – Workshop “Woodcut in the Digital Age”",
+      "detail": "Viện Goethe Việt Nam, 11/2012",
+      "title_en": "Diploma – workshop “Woodcut in the Digital Age”",
+      "detail_en": "Goethe-Institut Vietnam, 11/2012"
+    },
+    {
+      "image": "/assets/img/chung-nhan/2011-workshop-do-hoa-hue-1.jpg",
+      "title": "Chứng nhận – Workshop Đồ họa Huế lần 1",
+      "detail": "Huế, 9/2011",
+      "title_en": "Certificate – The 1st Hue Printmaking Workshop",
+      "detail_en": "Hue, 9/2011"
+    },
+    {
+      "image": "/assets/img/chung-nhan/2011-giay-khen-hoi-sinh-vien.jpg",
+      "title": "Giấy khen – Hướng dẫn trẻ em vẽ tranh về văn hóa giao thông",
+      "detail": "Hội Sinh viên Trường ĐHNT, 9/5/2011",
+      "title_en": "Certificate of merit – teaching children to draw on traffic culture",
+      "detail_en": "Student Association, Hue University of Arts, 9/5/2011"
+    }
+  ],
+  "community_lead": "Tham gia tổ chức và dẫn dắt các hoạt động nghệ thuật, giáo dục mỹ thuật vì cộng đồng và sinh viên.",
+  "community_lead_en": "Organising and hosting art and art-education activities for the community and students.",
+  "community": [
+    {
+      "date": "11/2024",
+      "title": "MC chương trình Triển lãm “Mùa đơm hoa”",
+      "detail": "Khoa Giáo dục Nghệ thuật & Thể chất, Trường Đại học Sư phạm – Đại học Đà Nẵng. Triển lãm chào mừng 30 năm thành lập Đại học Đà Nẵng và Ngày Nhà giáo Việt Nam 20/11/2024; trưng bày tác phẩm mỹ thuật của giảng viên và sinh viên.",
+      "tag": "MC",
+      "url": "",
+      "title_en": "MC of the exhibition programme “Mùa đơm hoa” (Season of Blossoms)",
+      "detail_en": "Faculty of Arts and Physical Education, University of Science and Education – The University of Da Nang. The exhibition celebrated the 30th anniversary of The University of Da Nang and Vietnamese Teachers’ Day (20/11/2024), showing artworks by lecturers and students.",
+      "tag_en": "MC"
+    },
+    {
+      "date": "28/09/2024",
+      "title": "Ban giám khảo Hội thi “Học sinh với kiến thức phòng, chống thiên tai” năm học 2024 – 2025",
+      "detail": "Quận Liên Chiểu, Đà Nẵng.",
+      "tag": "Giám khảo",
+      "url": "",
+      "title_en": "Judging panel, contest “Học sinh với kiến thức phòng, chống thiên tai” (Students’ Knowledge of Natural Disaster Prevention), school year 2024–2025",
+      "detail_en": "Liên Chiểu District, Da Nang.",
+      "tag_en": "Judge"
+    },
+    {
+      "date": "07/2023",
+      "title": "MC Lễ khai mạc Triển lãm “NẮNG” (Trúc Chỉ)",
+      "tag": "MC",
+      "url": "",
+      "detail": "Khai mạc 17h ngày 14/07/2023; triển lãm diễn ra 14/07 – 23/07/2023 tại Bảo tàng Mỹ thuật Đà Nẵng, 78 Lê Duẩn, TP Đà Nẵng.",
+      "title_en": "MC of the opening ceremony, exhibition “NẮNG” (Sunlight), Trúc Chỉ",
+      "tag_en": "MC",
+      "detail_en": "Opening at 5 pm on 14 July 2023; exhibition 14–23 July 2023 at the Da Nang Museum of Fine Arts, 78 Lê Duẩn, Da Nang."
+    },
+    {
+      "date": "—",
+      "title": "Thành viên Ban giám khảo Hội thi Nghiệp vụ Sư phạm giỏi",
+      "detail": "Khoa Giáo dục Tiểu học – Mầm non, Trường Đại học Sư phạm – Đại học Đà Nẵng tổ chức. Năm: đang cập nhật.",
+      "tag": "Giám khảo",
+      "url": "",
+      "title_en": "Member of the judging panel, Teaching Skills Contest (Hội thi Nghiệp vụ Sư phạm giỏi)",
+      "detail_en": "Organised by the Faculty of Primary and Preschool Education, University of Science and Education – The University of Da Nang. Year: to be updated.",
+      "tag_en": "Judge"
+    }
+  ],
+  "community_photos": [
+    {
+      "image": "/assets/img/uploads/2024-mc-trien-lam-mua-dom-hoa.jpg",
+      "title": "MC chương trình Triển lãm “Mùa đơm hoa”",
+      "detail": "Trường Đại học Sư phạm – Đại học Đà Nẵng, 11/2024",
+      "title_en": "MC of the exhibition programme “Mùa đơm hoa” (Season of Blossoms)",
+      "detail_en": "University of Science and Education – The University of Da Nang, November 2024"
+    },
+    {
+      "image": "/assets/img/uploads/2024-giam-khao-hoi-thi-phong-chong-thien-tai-lien-chieu.jpg",
+      "title": "Ban giám khảo Hội thi “Học sinh với kiến thức phòng, chống thiên tai” năm học 2024 – 2025",
+      "detail": "Quận Liên Chiểu, Đà Nẵng, 28/9/2024",
+      "title_en": "Judging panel, contest “Học sinh với kiến thức phòng, chống thiên tai” (Students’ Knowledge of Natural Disaster Prevention), school year 2024–2025",
+      "detail_en": "Liên Chiểu District, Da Nang, 28 September 2024"
+    },
+    {
+      "image": "/assets/img/uploads/2023-ap-phich-trien-lam-nang-truc-chi.jpg",
+      "title": "Áp phích Triển lãm “NẮNG” (Trúc Chỉ)",
+      "detail": "Khai mạc 17h ngày 14/07/2023, Bảo tàng Mỹ thuật Đà Nẵng",
+      "title_en": "Poster for the exhibition “NẮNG” (Sunlight), Trúc Chỉ",
+      "detail_en": "Opening at 5 pm, 14 July 2023, Da Nang Museum of Fine Arts"
+    },
+    {
+      "image": "/assets/img/uploads/2023-mc-trien-lam-nang-truc-chi.jpg",
+      "title": "MC Lễ khai mạc Triển lãm “NẮNG” (Trúc Chỉ)",
+      "detail": "Bảo tàng Mỹ thuật Đà Nẵng, 7/2023",
+      "title_en": "MC at the opening of the exhibition “NẮNG” (Sunlight), Trúc Chỉ",
+      "detail_en": "Da Nang Museum of Fine Arts, July 2023"
+    },
+    {
+      "image": "/assets/img/uploads/2023-khai-mac-trien-lam-nang-truc-chi.jpg",
+      "title": "Cắt băng khai mạc Triển lãm “NẮNG”",
+      "detail": "Bảo tàng Mỹ thuật Đà Nẵng, 14/07/2023",
+      "title_en": "Ribbon-cutting at the opening of “NẮNG”",
+      "detail_en": "Da Nang Museum of Fine Arts, 14 July 2023"
+    },
+    {
+      "image": "/assets/img/uploads/ban-giam-khao-hoi-thi-nghiep-vu-su-pham.jpg",
+      "title": "Ban giám khảo Hội thi Nghiệp vụ Sư phạm giỏi",
+      "detail": "Khoa Giáo dục Tiểu học – Mầm non, Trường Đại học Sư phạm – Đại học Đà Nẵng",
+      "title_en": "Judging panel, Teaching Skills Contest",
+      "detail_en": "Faculty of Primary and Preschool Education, University of Science and Education – The University of Da Nang"
+    }
+  ],
+  "press_photos": [
+    {
+      "image": "/assets/img/uploads/2024-toa-dam-ai-danang-tv-phat-bieu.jpg",
+      "title": "Khách mời tọa đàm “Sáng tạo Văn học Nghệ thuật thời đại trí tuệ nhân tạo”",
+      "detail": "Đài Phát thanh – Truyền hình Đà Nẵng, 8/2024",
+      "title_en": "Panel guest: “Literary and Artistic Creation in the Age of Artificial Intelligence”",
+      "detail_en": "Da Nang Radio and Television, August 2024"
+    },
+    {
+      "image": "/assets/img/uploads/2024-toa-dam-ai-danang-tv-truong-quay.jpg",
+      "title": "Trường quay tọa đàm “Sáng tạo Văn học Nghệ thuật thời đại trí tuệ nhân tạo”",
+      "detail": "Đài Phát thanh – Truyền hình Đà Nẵng, 8/2024",
+      "title_en": "In the studio: “Literary and Artistic Creation in the Age of Artificial Intelligence”",
+      "detail_en": "Da Nang Radio and Television, August 2024"
+    },
+    {
+      "image": "/assets/img/uploads/toa-dam-hoa-si-tre-danang-tv.jpg",
+      "title": "Trường quay tọa đàm “Họa sĩ trẻ”",
+      "detail": "Đài Phát thanh – Truyền hình Đà Nẵng",
+      "title_en": "In the studio: “Young Artists” panel",
+      "detail_en": "Da Nang Radio and Television"
+    }
+  ]
+}

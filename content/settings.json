@@ -1,0 +1,109 @@
+{
+  "site_url": "https://example.com",
+  "name": "Trầm Thị Trạch Oanh",
+  "kicker": "Giảng viên · Nhà nghiên cứu mỹ thuật · Họa sĩ",
+  "roles": [
+    "Lecturer",
+    "PhD in Art Theory and History",
+    "Fine Artist",
+    "Researcher"
+  ],
+  "intro": "Tiến sĩ chuyên ngành Lý luận và Lịch sử Mỹ thuật, giảng viên Khoa Giáo dục Nghệ thuật – Thể chất, Trường Đại học Sư phạm – Đại học Đà Nẵng. Được đào tạo về Đồ họa tạo hình, Trầm Thị Trạch Oanh sáng tác tranh in – khắc gỗ, khắc đồng, bookart printmaking – song song với nghiên cứu nghệ thuật Việt Nam và giảng dạy mỹ thuật.",
+  "portrait": "/assets/img/uploads/chan-dung-tram-thi-trach-oanh.jpg",
+  "portrait_alt": "Chân dung TS. Trầm Thị Trạch Oanh",
+  "roles_heading": "Giảng dạy, nghiên cứu và sáng tác như một thực hành thống nhất",
+  "role_teacher": "Giảng dạy tại Khoa Giáo dục Nghệ thuật – Thể chất, Trường Đại học Sư phạm – Đại học Đà Nẵng; quan tâm đến giáo dục mỹ thuật và ứng dụng công nghệ số, trí tuệ nhân tạo trong giáo dục nghệ thuật.",
+  "role_researcher": "Tiến sĩ Lý luận và Lịch sử Mỹ thuật; nghiên cứu tranh khắc kim loại Việt Nam, giáo dục nghệ thuật và giáo dục STEAM, với 19 bài báo và báo cáo khoa học trong nước và quốc tế.",
+  "role_artist": "Hội viên Hội Mĩ thuật Việt Nam (2019), sáng tác tranh khắc gỗ, khắc đồng và bookart printmaking; tác phẩm đạt nhiều giải thưởng trong nước và quốc tế.",
+  "highlights": [
+    {
+      "number": "TS.",
+      "text": "Tiến sĩ Lý luận và Lịch sử Mỹ thuật, Viện Văn hóa, Nghệ thuật, Thể thao và Du lịch Việt Nam",
+      "number_en": "PhD",
+      "text_en": "PhD in Art Theory and History, Vietnam National Institute of Culture, Arts, Sports and Tourism"
+    },
+    {
+      "number": "19",
+      "text": "bài báo và báo cáo khoa học (2019–2026), trong đó có tạp chí quốc tế ESCI",
+      "text_en": "journal articles and conference papers (2019–2026), including an ESCI-indexed international journal"
+    },
+    {
+      "number": "9",
+      "text": "giải thưởng mỹ thuật cấp tỉnh, quốc gia và quốc tế",
+      "text_en": "fine-art awards at provincial, national and international level"
+    },
+    {
+      "number": "2016",
+      "text": "Giải thưởng Họa sỹ trẻ, Triển lãm Nghệ thuật đương đại CLMTV, Thái Lan",
+      "text_en": "Young Artist Award, CLMTV Contemporary Art Exhibition, Thailand"
+    },
+    {
+      "number": "2019",
+      "text": "Hội viên Hội Mĩ thuật Việt Nam, chuyên ngành Đồ họa",
+      "text_en": "Member of the Vietnam Fine Arts Association, Printmaking section"
+    }
+  ],
+  "footer_line": "TS. Lý luận và Lịch sử Mỹ thuật · Giảng viên Khoa Giáo dục Nghệ thuật – Thể chất, Trường Đại học Sư phạm – Đại học Đà Nẵng · Hội viên Hội Mĩ thuật Việt Nam.",
+  "seo": {
+    "home_title": "Trầm Thị Trạch Oanh – Giảng viên, Tiến sĩ Lý luận & Lịch sử Mỹ thuật, Họa sĩ đồ họa",
+    "home_desc": "Website chính thức của TS. Trầm Thị Trạch Oanh: giảng viên Khoa Giáo dục Nghệ thuật – Thể chất, Trường Đại học Sư phạm – ĐH Đà Nẵng; Tiến sĩ Lý luận và Lịch sử Mỹ thuật; họa sĩ đồ họa, Hội viên Hội Mĩ thuật Việt Nam.",
+    "home_title_en": "Trầm Thị Trạch Oanh – Lecturer, PhD in Art Theory & History, Printmaker",
+    "home_desc_en": "Official website of Dr Trầm Thị Trạch Oanh: lecturer at the Faculty of Arts and Physical Education, University of Science and Education – The University of Da Nang; PhD in Art Theory and History; printmaker and member of the Vietnam Fine Arts Association."
+  },
+  "og_image": "/assets/img/uploads/og-tram-thi-trach-oanh.jpg",
+  "home_feature": {
+    "image": "/assets/img/uploads/clmtv-2016-trao-giai-hoa-sy-tre.jpg",
+    "kicker": "Dấu mốc quốc tế · International",
+    "title": "Giải thưởng Họa sỹ trẻ – CLMTV 2016",
+    "text": "Tại Triển lãm Nghệ thuật đương đại CLMTV 2016 (Campuchia – Lào – Myanmar – Thái Lan – Việt Nam), Mahasarakham University, Thái Lan, Trầm Thị Trạch Oanh nhận Giải thưởng Họa sỹ trẻ (Young Artists Award).",
+    "link": "activities.html",
+    "kicker_en": "International milestone",
+    "title_en": "Young Artist Award – CLMTV 2016",
+    "text_en": "At the CLMTV Contemporary Art Exhibition 2016 (Cambodia – Laos – Myanmar – Thailand – Vietnam), Mahasarakham University, Thailand, Trầm Thị Trạch Oanh received the Young Artists Award."
+  },
+  "kicker_en": "Lecturer · Art researcher · Artist",
+  "intro_en": "PhD in Art Theory and History and lecturer at the Faculty of Arts and Physical Education, University of Science and Education – The University of Da Nang. Trained in fine-art printmaking, Trầm Thị Trạch Oanh makes woodcuts, copper-plate etchings and bookart printmaking alongside her research on Vietnamese art and her teaching of fine arts.",
+  "portrait_alt_en": "Portrait of Dr Trầm Thị Trạch Oanh",
+  "roles_heading_en": "Teaching, research and studio practice as one",
+  "role_teacher_en": "Teaches at the Faculty of Arts and Physical Education, University of Science and Education – The University of Da Nang; interested in art education and the use of digital technology and artificial intelligence in arts education.",
+  "role_researcher_en": "PhD in Art Theory and History; researches Vietnamese metal-plate printmaking, arts education and STEAM education, with 19 journal articles and conference papers published in Vietnam and internationally.",
+  "role_artist_en": "Member of the Vietnam Fine Arts Association (2019), working in woodcut, copper-plate etching and bookart printmaking; her works have received numerous national and international awards.",
+  "footer_line_en": "PhD in Art Theory and History · Lecturer, Faculty of Arts and Physical Education, University of Science and Education – The University of Da Nang · Member of the Vietnam Fine Arts Association.",
+  "gallery": [
+    {
+      "image": "/assets/img/uploads/2026-le-nhan-bang-tien-si-dai-dien-ncs-phat-bieu.jpg",
+      "title": "Đại diện nghiên cứu sinh phát biểu tại Lễ nhận bằng Tiến sĩ",
+      "detail": "14/11/2026 · Viện Văn hóa, Nghệ thuật, Thể thao và Du lịch Việt Nam (VICAST)",
+      "title_en": "Speaking on behalf of the doctoral graduates at the PhD degree ceremony",
+      "detail_en": "14 November 2026 · Vietnam National Institute of Culture, Arts, Sports and Tourism (VICAST)"
+    },
+    {
+      "image": "/assets/img/uploads/2024-toa-dam-ai-danang-tv-phat-bieu.jpg",
+      "title": "Khách mời tọa đàm “Sáng tạo Văn học Nghệ thuật thời đại trí tuệ nhân tạo”",
+      "detail": "Đài Phát thanh – Truyền hình Đà Nẵng, 8/2024",
+      "title_en": "Panel guest: “Literary and Artistic Creation in the Age of Artificial Intelligence”",
+      "detail_en": "Da Nang Radio and Television, August 2024"
+    },
+    {
+      "image": "/assets/img/uploads/khach-quoc-te-tham-tac-pham-bao-tang-my-thuat-da-nang.jpg",
+      "title": "Phu nhân lãnh đạo Papua New Guinea thưởng lãm chùm tác phẩm của Trầm Thị Trạch Oanh",
+      "detail": "Trong chuyến thăm Bảo tàng Mỹ thuật Đà Nẵng, đoàn khách đặc biệt yêu thích chùm tác phẩm của Trầm Thị Trạch Oanh",
+      "title_en": "The spouse of Papua New Guinea’s leader views a group of works by Trầm Thị Trạch Oanh",
+      "detail_en": "During the visit to the Da Nang Museum of Fine Arts, the delegation showed particular admiration for her group of works"
+    },
+    {
+      "image": "/assets/img/uploads/bao-ve-luan-an-tien-si-tram-thi-trach-oanh.jpg",
+      "title": "Bảo vệ luận án Tiến sĩ cấp Viện",
+      "detail": "Hội đồng đánh giá luận án Tiến sĩ cấp Viện, ngành Lý luận và Lịch sử Mỹ thuật (mã ngành 9210101) · Viện Văn hóa, Nghệ thuật, Thể thao và Du lịch Việt Nam, Hà Nội",
+      "title_en": "Doctoral thesis defence",
+      "detail_en": "Institute-level doctoral thesis committee, Art Theory and History (code 9210101) · Vietnam National Institute of Culture, Arts, Sports and Tourism, Hanoi"
+    },
+    {
+      "image": "/assets/img/uploads/2023-khen-thuong-cong-doan-dai-hoc-da-nang.jpg",
+      "title": "Nhận khen thưởng cấp Đại học Đà Nẵng",
+      "detail": "Hội nghị tổng kết hoạt động Công đoàn năm học 2022–2023 và triển khai nhiệm vụ năm học 2023–2024, Công đoàn Đại học Đà Nẵng · Đà Nẵng, 9/2023",
+      "title_en": "Receiving a commendation from The University of Da Nang",
+      "detail_en": "Trade Union conference reviewing the 2022–2023 academic year and launching 2023–2024 tasks, The University of Da Nang Trade Union · Da Nang, September 2023"
+    }
+  ]
+}

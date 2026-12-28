@@ -1,0 +1,131 @@
+{
+  "heading": "Tiểu sử",
+  "lead": "Giảng viên đại học, nhà nghiên cứu mỹ thuật và họa sĩ đồ họa – một hành trình đi từ xưởng in đến giảng đường và nghiên cứu lý luận.",
+  "image": "/assets/img/uploads/chan-dung-tram-thi-trach-oanh.jpg",
+  "image_alt": "Chân dung TS. Trầm Thị Trạch Oanh trong tà áo dài",
+  "bio_lead": "Trầm Thị Trạch Oanh là Tiến sĩ chuyên ngành Lý luận và Lịch sử Mỹ thuật, hiện là giảng viên Khoa Giáo dục Nghệ thuật – Thể chất, Trường Đại học Sư phạm – Đại học Đà Nẵng.",
+  "bio": "Tốt nghiệp đại học ngành Đồ họa tạo hình tại Trường Đại học Nghệ thuật – Đại học Huế, Trầm Thị Trạch Oanh tiếp tục học Thạc sĩ chuyên ngành Mĩ thuật tạo hình – Đồ họa tại Trường Đại học Mĩ thuật Việt Nam và bảo vệ học vị Tiến sĩ Lý luận và Lịch sử Mỹ thuật tại Viện Văn hóa, Nghệ thuật, Thể thao và Du lịch Việt Nam.\n\nTừ năm 2016 đến 2019, Trầm Thị Trạch Oanh là giảng viên Trường Đại học Nghệ thuật – Đại học Huế; từ tháng 12/2019 công tác tại Khoa Giáo dục Nghệ thuật (nay là Khoa Giáo dục Nghệ thuật – Thể chất), Trường Đại học Sư phạm – Đại học Đà Nẵng. Hướng nghiên cứu trọng tâm là tranh khắc kim loại Việt Nam, bên cạnh giáo dục nghệ thuật, giáo dục STEAM và chuyển đổi số trong đào tạo mỹ thuật, với các công bố trên Tạp chí Mỹ thuật, Tạp chí Văn hoá Nghệ thuật, Tạp chí Giáo dục Nghệ thuật, Journal of Art and Media Studies…\n\nTừ những năm học tại Huế, tác giả đã tham gia nhiều workshop đồ họa in quốc tế cùng Viện Goethe và New Space Arts Foundation, và sáng tác các tác phẩm tranh khắc gỗ, khắc đồng, bookart printmaking. Các tác phẩm “Âm vang sóng biển”, “Năng Lượng Kết Nối”, “Sức sống 41độ C” và “Hoa của đất” đã đạt giải thưởng của Liên hiệp các Hội Văn học Nghệ thuật Việt Nam, Ủy ban nhân dân tỉnh Quảng Nam và Triển lãm Nghệ thuật đương đại CLMTV 2016 tại Thái Lan. Năm 2019, tác giả trở thành Hội viên Hội Mĩ thuật Việt Nam, chuyên ngành Đồ họa.",
+  "origin": "Nguyên quán: Tiên Cảnh, Tiên Phước, Quảng Nam (nay thuộc thành phố Đà Nẵng).",
+  "education": [
+    {
+      "level": "Tiến sĩ",
+      "title": "Chuyên ngành Lý luận và Lịch sử Mỹ thuật",
+      "detail": "Viện Văn hóa, Nghệ thuật, Thể thao và Du lịch Việt Nam · PhD in Art Theory and History",
+      "title_en": "Art Theory and History",
+      "detail_en": "Vietnam National Institute of Culture, Arts, Sports and Tourism"
+    },
+    {
+      "level": "Thạc sĩ",
+      "title": "Chuyên ngành Mĩ thuật tạo hình – Đồ họa",
+      "detail": "Trường Đại học Mĩ thuật Việt Nam · MFA in Printmaking",
+      "title_en": "Fine Arts – Printmaking",
+      "detail_en": "Vietnam University of Fine Arts"
+    },
+    {
+      "level": "Đại học",
+      "title": "Ngành Đồ họa tạo hình",
+      "detail": "Trường Đại học Nghệ thuật – Đại học Huế · BFA in Graphic Arts",
+      "title_en": "Graphic Arts (Fine-art printmaking)",
+      "detail_en": "University of Arts – Hue University"
+    }
+  ],
+  "career": [
+    {
+      "date": "5/2023 – nay",
+      "title": "Giảng viên, Khoa Giáo dục Nghệ thuật – Thể chất",
+      "detail": "Trường Đại học Sư phạm – Đại học Đà Nẵng",
+      "title_en": "Lecturer, Faculty of Arts and Physical Education",
+      "detail_en": "University of Science and Education – The University of Da Nang"
+    },
+    {
+      "date": "12/2019 – 5/2023",
+      "title": "Giảng viên, Khoa Giáo dục Nghệ thuật",
+      "detail": "Trường Đại học Sư phạm – Đại học Đà Nẵng",
+      "title_en": "Lecturer, Faculty of Arts Education",
+      "detail_en": "University of Science and Education – The University of Da Nang"
+    },
+    {
+      "date": "02/2016 – 11/2019",
+      "title": "Giảng viên",
+      "detail": "Trường Đại học Nghệ thuật – Đại học Huế",
+      "title_en": "Lecturer",
+      "detail_en": "University of Arts – Hue University"
+    },
+    {
+      "date": "2019",
+      "title": "Hội viên Hội Mĩ thuật Việt Nam",
+      "detail": "Chuyên ngành Đồ họa",
+      "title_en": "Member, Vietnam Fine Arts Association",
+      "detail_en": "Printmaking section"
+    }
+  ],
+  "fields": [
+    {
+      "vi": "Lý luận và Lịch sử Mỹ thuật",
+      "en": "Art theory and art history"
+    },
+    {
+      "vi": "Tranh khắc kim loại Việt Nam",
+      "en": "Vietnamese intaglio and metal-plate printmaking"
+    },
+    {
+      "vi": "Đồ họa tạo hình và nghệ thuật in",
+      "en": "Fine-art printmaking"
+    },
+    {
+      "vi": "Nghiên cứu nghệ thuật Việt Nam",
+      "en": "Vietnamese art studies"
+    },
+    {
+      "vi": "Sáng tác mỹ thuật và nghệ thuật đương đại",
+      "en": "Studio practice and contemporary art"
+    },
+    {
+      "vi": "Giáo dục STEAM",
+      "en": "STEAM education"
+    },
+    {
+      "vi": "Giáo dục Mỹ thuật",
+      "en": "Art education"
+    },
+    {
+      "vi": "Công nghệ số và trí tuệ nhân tạo trong nghệ thuật và giáo dục nghệ thuật",
+      "en": "Digital technology and AI in art and art education"
+    }
+  ],
+  "statement_lead": "Kết nối thực hành sáng tác đồ họa với nghiên cứu lý luận, lịch sử mỹ thuật Việt Nam, và chuyển hóa cả hai vào giảng dạy.",
+  "statement": "Trong sáng tác, tranh in – khắc gỗ, khắc kim loại và bookart – là ngôn ngữ chính để tìm hiểu chất liệu, dấu vết và không gian. Trong nghiên cứu, trọng tâm là lý luận và lịch sử mỹ thuật, đặc biệt là nghệ thuật Việt Nam. Trong giảng dạy, định hướng là xây dựng năng lực thẩm mỹ và sáng tạo cho người học, đồng thời khai thác công nghệ số và trí tuệ nhân tạo như công cụ mới cho nghệ thuật và giáo dục nghệ thuật.",
+  "statement_en": "In her studio practice, printmaking – woodcut, metal-plate printmaking and bookart – is the main language for exploring material, trace and space. In research, her focus is art theory and art history, particularly Vietnamese art. In teaching, she aims to build learners’ aesthetic and creative capacities, while exploring digital technology and artificial intelligence as new tools for art and arts education.",
+  "heading_en": "Biography",
+  "lead_en": "University lecturer, art researcher and printmaker – a path that runs from the print studio to the lecture hall and to art-theoretical research.",
+  "image_alt_en": "Portrait of Dr Trầm Thị Trạch Oanh in an áo dài",
+  "bio_lead_en": "Trầm Thị Trạch Oanh holds a PhD in Art Theory and History and is a lecturer at the Faculty of Arts and Physical Education, University of Science and Education – The University of Da Nang.",
+  "bio_en": "After graduating in Graphic Arts (fine-art printmaking) from the University of Arts – Hue University, Trầm Thị Trạch Oanh completed a Master’s degree in Fine Arts – Printmaking at the Vietnam University of Fine Arts and earned her doctorate in Art Theory and History at the Vietnam National Institute of Culture, Arts, Sports and Tourism.\n\nFrom 2016 to 2019 she was a lecturer at the University of Arts – Hue University; since December 2019 she has worked at the Faculty of Arts Education (now the Faculty of Arts and Physical Education), University of Science and Education – The University of Da Nang. Her main research focus is Vietnamese metal-plate printmaking, alongside arts education, STEAM education and digital transformation in fine arts training, with publications in Tạp chí Mỹ thuật, Tạp chí Văn hoá Nghệ thuật, Tạp chí Giáo dục Nghệ thuật and the Journal of Art and Media Studies, among others.\n\nSince her student years in Hue she has taken part in many international printmaking workshops with the Goethe-Institut and the New Space Arts Foundation, and has produced woodcuts, copper-plate etchings and bookart printmaking. Her works “Âm vang sóng biển”, “Năng Lượng Kết Nối”, “Sức sống 41độ C” and “Hoa của đất” have received awards from the Vietnam Union of Literature and Arts Associations, the People’s Committee of Quang Nam Province and the CLMTV Contemporary Art Exhibition 2016 in Thailand. In 2019 she became a member of the Vietnam Fine Arts Association, Printmaking section.",
+  "origin_en": "Ancestral home: Tiên Cảnh, Tiên Phước, Quảng Nam (now part of Da Nang City).",
+  "statement_lead_en": "Connecting studio printmaking with research in art theory and the history of Vietnamese art, and bringing both into teaching.",
+  "career_photos": [
+    {
+      "image": "/assets/img/uploads/song-va-lam-viec-o-hue-tram-thi-trach-oanh.jpg",
+      "title": "Sống và làm việc ở Huế – miền di sản miền Trung 10 năm",
+      "detail": "Trầm Thị Trạch Oanh tại Huế",
+      "title_en": "Ten years living and working in Huế, the heritage city of Central Vietnam",
+      "detail_en": "Trầm Thị Trạch Oanh in Huế"
+    },
+    {
+      "image": "/assets/img/uploads/tram-thi-trach-oanh-tai-truong-dhsp-dhdn.jpg",
+      "title": "TS. Trầm Thị Trạch Oanh tại Trường Đại học Sư phạm – Đại học Đà Nẵng (UED)",
+      "detail": "Nơi công tác từ tháng 12/2019",
+      "title_en": "Dr Trầm Thị Trạch Oanh at the University of Science and Education – The University of Da Nang (UED)",
+      "detail_en": "Her workplace since December 2019"
+    }
+  ],
+  "fields_photos": [
+    {
+      "image": "/assets/img/uploads/gioi-thieu-tranh-khac-go-dan-gian-cho-sinh-vien.jpg",
+      "title": "Giới thiệu tranh khắc gỗ dân gian cho sinh viên tại xưởng đồ họa",
+      "detail": "Trường Đại học Sư phạm – Đại học Đà Nẵng · Ảnh: Giảng đường Tương Lai by UED",
+      "title_en": "Introducing traditional woodblock prints to students in the printmaking studio",
+      "detail_en": "University of Science and Education – The University of Da Nang · Photo: Giảng đường Tương Lai by UED"
+    }
+  ]
+}

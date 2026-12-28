@@ -1,0 +1,1435 @@
+backend:
+  name: git-gateway
+  branch: main
+  commit_messages:
+    update: Cập nhật {{slug}}
+locale: vi
+site_url: https://example.com
+display_url: https://example.com
+media_folder: assets/img/uploads
+public_folder: /assets/img/uploads
+collections:
+- name: trang
+  label: Nội dung các trang
+  editor:
+    preview: false
+  files:
+  - name: settings
+    label: Trang chủ & thông tin chung
+    file: content/settings.json
+    fields:
+    - name: site_url
+      label: Địa chỉ website (tên miền)
+      widget: string
+      hint: 'Ví dụ: https://ten-mien-cua-ban.vn – dùng cho Google'
+    - name: name
+      label: Họ và tên
+      widget: string
+    - name: kicker
+      label: Dòng giới thiệu nhỏ trên tên
+      widget: string
+    - name: kicker_en
+      label: Dòng giới thiệu nhỏ trên tên (English)
+      widget: string
+      required: false
+    - name: roles
+      label: Chức danh (tiếng Anh)
+      widget: list
+      field:
+        name: role
+        label: Chức danh
+        widget: string
+    - name: intro
+      label: Lời giới thiệu ngắn
+      widget: text
+    - name: intro_en
+      label: Lời giới thiệu ngắn (English)
+      widget: text
+      required: false
+    - name: portrait
+      label: Ảnh chân dung
+      widget: image
+      required: false
+      hint: Ảnh dọc, tỷ lệ khoảng 3:4, rộng tối thiểu 1200px
+    - name: og_image
+      label: Ảnh khi chia sẻ lên Facebook/Zalo (tỷ lệ ngang 1200×630)
+      widget: image
+      required: false
+    - name: portrait_alt
+      label: Mô tả ảnh chân dung (cho Google & người khiếm thị)
+      widget: string
+    - name: portrait_alt_en
+      label: Mô tả ảnh chân dung (cho Google & người khiếm thị) (English)
+      widget: string
+      required: false
+    - name: roles_heading
+      label: Tiêu đề phần Ba vai trò
+      widget: string
+    - name: roles_heading_en
+      label: Tiêu đề phần Ba vai trò (English)
+      widget: string
+      required: false
+    - name: role_teacher
+      label: 'Đoạn: Giảng viên đại học'
+      widget: text
+    - name: role_teacher_en
+      label: 'Đoạn: Giảng viên đại học (English)'
+      widget: text
+      required: false
+    - name: role_researcher
+      label: 'Đoạn: Nhà nghiên cứu'
+      widget: text
+    - name: role_researcher_en
+      label: 'Đoạn: Nhà nghiên cứu (English)'
+      widget: text
+      required: false
+    - name: role_artist
+      label: 'Đoạn: Họa sĩ'
+      widget: text
+    - name: role_artist_en
+      label: 'Đoạn: Họa sĩ (English)'
+      widget: text
+      required: false
+    - name: highlights
+      label: Thành tựu nổi bật (4 ô số)
+      widget: list
+      fields:
+      - name: number
+        label: Số / chữ lớn
+        widget: string
+      - name: number_en
+        label: Số / chữ lớn (English)
+        widget: string
+        required: false
+      - name: text
+        label: Mô tả
+        widget: string
+      - name: text_en
+        label: Mô tả (English)
+        widget: string
+        required: false
+    - name: home_feature
+      label: Khối nổi bật trên Trang chủ (ảnh + đoạn giới thiệu)
+      widget: object
+      required: false
+      fields:
+      - name: image
+        label: Ảnh
+        widget: image
+        required: false
+        hint: Để trống ảnh thì khối này sẽ ẩn
+      - name: kicker
+        label: Dòng nhỏ phía trên
+        widget: string
+        required: false
+      - name: kicker_en
+        label: Dòng nhỏ phía trên (English)
+        widget: string
+        required: false
+      - name: title
+        label: Tiêu đề
+        widget: string
+        required: false
+      - name: title_en
+        label: Tiêu đề (English)
+        widget: string
+        required: false
+      - name: text
+        label: Nội dung
+        widget: text
+        required: false
+      - name: text_en
+        label: Nội dung (English)
+        widget: text
+        required: false
+      - name: link
+        label: Liên kết (ví dụ activities.html)
+        widget: string
+        required: false
+    - name: footer_line
+      label: Dòng chân trang
+      widget: text
+    - name: footer_line_en
+      label: Dòng chân trang (English)
+      widget: text
+      required: false
+    - name: seo
+      label: SEO trang chủ
+      widget: object
+      fields:
+      - name: home_title
+        label: Tiêu đề hiển thị trên Google
+        widget: string
+      - name: home_title_en
+        label: Tiêu đề hiển thị trên Google (English)
+        widget: string
+        required: false
+      - name: home_desc
+        label: Mô tả trên Google (khoảng 150 ký tự)
+        widget: text
+      - name: home_desc_en
+        label: Mô tả trên Google (khoảng 150 ký tự) (English)
+        widget: text
+        required: false
+    - name: gallery
+      label: Hình ảnh nổi bật (Trang chủ)
+      widget: list
+      required: false
+      summary: '{{fields.title}}'
+      fields:
+      - name: image
+        label: Ảnh
+        widget: image
+      - name: title
+        label: Chú thích
+        widget: string
+      - name: title_en
+        label: Chú thích (English)
+        widget: string
+        required: false
+      - name: detail
+        label: Sự kiện, địa điểm, thời gian
+        widget: string
+      - name: detail_en
+        label: Sự kiện, địa điểm, thời gian (English)
+        widget: string
+        required: false
+  - name: news
+    label: Tin mới / Hoạt động mới (Trang chủ)
+    file: content/news.json
+    fields:
+    - name: items
+      label: Danh sách tin (tin mới nhất đặt lên đầu)
+      widget: list
+      fields:
+      - name: date
+        label: Thời gian
+        widget: string
+        hint: 'Ví dụ: 03/2027'
+      - name: tag
+        label: Nhãn
+        widget: string
+        required: false
+        hint: Bài báo, Triển lãm, Hội thảo, Giải thưởng…
+      - name: tag_en
+        label: Nhãn (English)
+        widget: string
+        required: false
+      - name: title
+        label: Tiêu đề
+        widget: string
+      - name: title_en
+        label: Tiêu đề (English)
+        widget: string
+        required: false
+      - name: detail
+        label: Chi tiết
+        widget: text
+        required: false
+      - name: detail_en
+        label: Chi tiết (English)
+        widget: text
+        required: false
+      - name: url
+        label: Đường dẫn (nếu có)
+        widget: string
+        required: false
+  - name: about
+    label: Giới thiệu
+    file: content/about.json
+    fields:
+    - name: heading
+      label: Tiêu đề trang
+      widget: string
+    - name: heading_en
+      label: Tiêu đề trang (English)
+      widget: string
+      required: false
+    - name: lead
+      label: Câu dẫn
+      widget: text
+    - name: lead_en
+      label: Câu dẫn (English)
+      widget: text
+      required: false
+    - name: image
+      label: Ảnh tác giả (tùy chọn)
+      widget: image
+      required: false
+    - name: image_alt
+      label: Mô tả ảnh
+      widget: string
+      required: false
+    - name: image_alt_en
+      label: Mô tả ảnh (English)
+      widget: string
+      required: false
+    - name: bio_lead
+      label: Câu mở đầu tiểu sử
+      widget: text
+    - name: bio_lead_en
+      label: Câu mở đầu tiểu sử (English)
+      widget: text
+      required: false
+    - name: bio
+      label: Tiểu sử
+      widget: text
+      hint: Để một dòng trống giữa các đoạn. **chữ đậm**, [chữ](https://link)
+    - name: bio_en
+      label: Tiểu sử (English)
+      widget: text
+      required: false
+    - name: origin
+      label: Quê quán
+      widget: string
+      required: false
+    - name: origin_en
+      label: Quê quán (English)
+      widget: string
+      required: false
+    - name: education
+      label: Đào tạo & học vị
+      widget: list
+      fields:
+      - name: level
+        label: Bậc
+        widget: string
+      - name: level_en
+        label: Bậc (English)
+        widget: string
+        required: false
+      - name: year
+        label: Năm tốt nghiệp
+        widget: string
+        required: false
+      - name: title
+        label: Chuyên ngành
+        widget: string
+      - name: title_en
+        label: Chuyên ngành (English)
+        widget: string
+        required: false
+      - name: detail
+        label: Cơ sở đào tạo
+        widget: string
+      - name: detail_en
+        label: Cơ sở đào tạo (English)
+        widget: string
+        required: false
+    - name: career
+      label: Quá trình công tác
+      widget: list
+      fields:
+      - name: date
+        label: Thời gian
+        widget: string
+      - name: title
+        label: Chức vụ / vị trí
+        widget: string
+      - name: title_en
+        label: Chức vụ / vị trí (English)
+        widget: string
+        required: false
+      - name: detail
+        label: Đơn vị / ghi chú
+        widget: string
+        required: false
+      - name: detail_en
+        label: Đơn vị / ghi chú (English)
+        widget: string
+        required: false
+    - name: fields
+      label: Lĩnh vực chuyên môn
+      widget: list
+      fields:
+      - name: vi
+        label: Tiếng Việt
+        widget: string
+      - name: en
+        label: Tiếng Anh
+        widget: string
+        required: false
+    - name: statement_lead
+      label: Định hướng – câu dẫn
+      widget: text
+    - name: statement_lead_en
+      label: Định hướng – câu dẫn (English)
+      widget: text
+      required: false
+    - name: statement
+      label: Định hướng – nội dung
+      widget: text
+    - name: statement_en
+      label: Định hướng – nội dung (English)
+      widget: text
+      required: false
+    - name: career_photos
+      label: Quá trình công tác – hình ảnh
+      widget: list
+      required: false
+      summary: '{{fields.title}}'
+      fields:
+      - name: image
+        label: Ảnh
+        widget: image
+      - name: title
+        label: Chú thích
+        widget: string
+      - name: title_en
+        label: Chú thích (English)
+        widget: string
+        required: false
+      - name: detail
+        label: Sự kiện, địa điểm, thời gian
+        widget: string
+      - name: detail_en
+        label: Sự kiện, địa điểm, thời gian (English)
+        widget: string
+        required: false
+    - name: fields_photos
+      label: Lĩnh vực chuyên môn – hình ảnh
+      widget: list
+      required: false
+      summary: '{{fields.title}}'
+      fields:
+      - name: image
+        label: Ảnh
+        widget: image
+      - name: title
+        label: Chú thích
+        widget: string
+      - name: title_en
+        label: Chú thích (English)
+        widget: string
+        required: false
+      - name: detail
+        label: Sự kiện, địa điểm, thời gian
+        widget: string
+      - name: detail_en
+        label: Sự kiện, địa điểm, thời gian (English)
+        widget: string
+        required: false
+  - name: research
+    label: Nghiên cứu & Công bố
+    file: content/research.json
+    fields:
+    - name: lead
+      label: Câu dẫn
+      widget: text
+    - name: lead_en
+      label: Câu dẫn (English)
+      widget: text
+      required: false
+    - name: dissertation
+      label: Luận án tiến sĩ
+      widget: object
+      fields:
+      - name: title
+        label: Tên luận án
+        widget: string
+        required: false
+      - name: title_en
+        label: Tên luận án (English)
+        widget: string
+        required: false
+      - name: specialty
+        label: Chuyên ngành
+        widget: string
+      - name: specialty_en
+        label: Chuyên ngành (English)
+        widget: string
+        required: false
+      - name: institution
+        label: Cơ sở đào tạo
+        widget: string
+      - name: institution_en
+        label: Cơ sở đào tạo (English)
+        widget: string
+        required: false
+      - name: year
+        label: Năm bảo vệ
+        widget: string
+        required: false
+      - name: advisor
+        label: Người hướng dẫn
+        widget: string
+        required: false
+      - name: advisor_en
+        label: Người hướng dẫn (English)
+        widget: string
+        required: false
+      - name: url
+        label: Đường dẫn
+        widget: string
+        required: false
+    - name: international
+      label: Bài báo quốc tế
+      widget: list
+      summary: '{{fields.citation}}'
+      fields:
+      - name: citation
+        label: Trích dẫn đầy đủ
+        widget: text
+        hint: Tác giả (Năm). Tên bài. *Tên tạp chí*, tập(số), trang.
+      - name: citation_en
+        label: Trích dẫn đầy đủ (English)
+        widget: text
+        required: false
+      - name: url
+        label: DOI / đường dẫn
+        widget: string
+        required: false
+        hint: 'Ví dụ: https://doi.org/10.xxxx/xxxx'
+    - name: national
+      label: Bài báo trong nước
+      widget: list
+      summary: '{{fields.citation}}'
+      fields:
+      - name: citation
+        label: Trích dẫn đầy đủ
+        widget: text
+        hint: Tác giả (Năm). Tên bài. *Tên tạp chí*, tập(số), trang.
+      - name: citation_en
+        label: Trích dẫn đầy đủ (English)
+        widget: text
+        required: false
+      - name: url
+        label: DOI / đường dẫn
+        widget: string
+        required: false
+        hint: 'Ví dụ: https://doi.org/10.xxxx/xxxx'
+    - name: proceedings
+      label: Kỷ yếu hội thảo khoa học
+      widget: list
+      summary: '{{fields.citation}}'
+      fields:
+      - name: citation
+        label: Trích dẫn đầy đủ
+        widget: text
+        hint: Tác giả (Năm). Tên bài. *Tên tạp chí*, tập(số), trang.
+      - name: citation_en
+        label: Trích dẫn đầy đủ (English)
+        widget: text
+        required: false
+      - name: url
+        label: DOI / đường dẫn
+        widget: string
+        required: false
+        hint: 'Ví dụ: https://doi.org/10.xxxx/xxxx'
+    - name: books
+      label: Sách, giáo trình, tài liệu bồi dưỡng
+      widget: list
+      summary: '{{fields.citation}}'
+      fields:
+      - name: citation
+        label: Trích dẫn đầy đủ
+        widget: text
+        hint: Tác giả (Năm). Tên bài. *Tên tạp chí*, tập(số), trang.
+      - name: citation_en
+        label: Trích dẫn đầy đủ (English)
+        widget: text
+        required: false
+      - name: url
+        label: DOI / đường dẫn
+        widget: string
+        required: false
+        hint: 'Ví dụ: https://doi.org/10.xxxx/xxxx'
+    - name: projects
+      label: Đề tài nghiên cứu
+      widget: list
+      fields:
+      - name: title
+        label: Tên đề tài
+        widget: string
+      - name: title_en
+        label: Tên đề tài (English)
+        widget: string
+        required: false
+      - name: period
+        label: Thời gian
+        widget: string
+      - name: level
+        label: Cấp quản lý
+        widget: string
+        required: false
+      - name: level_en
+        label: Cấp quản lý (English)
+        widget: string
+        required: false
+      - name: role
+        label: Vai trò
+        widget: string
+        required: false
+      - name: role_en
+        label: Vai trò (English)
+        widget: string
+        required: false
+      - name: status
+        label: Tình trạng
+        widget: string
+        required: false
+      - name: status_en
+        label: Tình trạng (English)
+        widget: string
+        required: false
+    - name: conferences
+      label: Hội thảo & hội nghị khoa học
+      widget: list
+      summary: '{{fields.date}} – {{fields.title}}'
+      fields:
+      - name: date
+        label: Thời gian
+        widget: string
+      - name: title
+        label: Tên
+        widget: string
+      - name: title_en
+        label: Tên (English)
+        widget: string
+        required: false
+      - name: detail
+        label: Chi tiết
+        widget: text
+        required: false
+      - name: detail_en
+        label: Chi tiết (English)
+        widget: text
+        required: false
+      - name: tag
+        label: Nhãn
+        widget: string
+        required: false
+      - name: tag_en
+        label: Nhãn (English)
+        widget: string
+        required: false
+      - name: url
+        label: Đường dẫn
+        widget: string
+        required: false
+    - name: conference_photos
+      label: Hội thảo – hình ảnh
+      widget: list
+      required: false
+      summary: '{{fields.title}}'
+      fields:
+      - name: image
+        label: Ảnh
+        widget: image
+      - name: title
+        label: Chú thích
+        widget: string
+      - name: title_en
+        label: Chú thích (English)
+        widget: string
+        required: false
+      - name: detail
+        label: Sự kiện, địa điểm, thời gian
+        widget: string
+      - name: detail_en
+        label: Sự kiện, địa điểm, thời gian (English)
+        widget: string
+        required: false
+  - name: works
+    label: Tác phẩm
+    file: content/works.json
+    fields:
+    - name: items
+      label: Danh sách tác phẩm
+      widget: list
+      summary: '{{fields.title}} – {{fields.year}}'
+      fields:
+      - name: hidden
+        label: Ẩn khỏi website (tạm thời)
+        widget: boolean
+        default: false
+        required: false
+        hint: Bật khi chưa có ảnh; tác phẩm vẫn được lưu và có thể hiện lại bất cứ lúc nào.
+      - name: title
+        label: Tên tác phẩm
+        widget: string
+      - name: title_en
+        label: Tên tác phẩm dịch tiếng Anh (hiện trong ngoặc)
+        widget: string
+        required: false
+      - name: image
+        label: Ảnh tác phẩm
+        widget: image
+        required: false
+        hint: Ảnh chụp thẳng, đủ sáng, giữ nguyên màu bản gốc
+      - name: images
+        label: Các bức / ảnh tiếp theo (bộ nhiều bức hoặc nhiều góc chụp sắp đặt)
+        widget: list
+        required: false
+        hint: Ảnh chính ở trên là bức 1; thêm bức 2, 3… vào đây. Các bức sẽ hiển thị cạnh nhau.
+        field:
+          name: image
+          label: Ảnh
+          widget: image
+      - name: alt
+        label: Mô tả ảnh (tùy chọn)
+        widget: string
+        required: false
+      - name: alt_en
+        label: Mô tả ảnh (tùy chọn) (English)
+        widget: string
+        required: false
+      - name: medium
+        label: Chất liệu
+        widget: string
+      - name: medium_en
+        label: Chất liệu (English)
+        widget: string
+        required: false
+      - name: size
+        label: Kích thước
+        widget: string
+      - name: size_en
+        label: Kích thước (English)
+        widget: string
+        required: false
+      - name: year
+        label: Năm
+        widget: string
+      - name: year_en
+        label: Năm (English)
+        widget: string
+        required: false
+      - name: category
+        label: Nhóm kỹ thuật (bộ lọc)
+        widget: select
+        options:
+        - Khắc gỗ
+        - Khắc kim loại
+        - Bookart printmaking
+        - Sắp đặt
+        - Thiết kế đồ họa
+        - Kỹ thuật khác
+      - name: ratio
+        label: Tỷ lệ khung khi chưa có ảnh (rộng/cao)
+        widget: string
+        required: false
+        hint: Ví dụ 30/40
+      - name: award
+        label: Giải thưởng / nơi trưng bày
+        widget: string
+        required: false
+      - name: award_en
+        label: Giải thưởng / nơi trưng bày (English)
+        widget: string
+        required: false
+      - name: award_url
+        label: Link bài báo về giải thưởng (nếu có)
+        widget: string
+        required: false
+      - name: large
+        label: Hiển thị khổ lớn (chiếm 2 cột)
+        widget: boolean
+        required: false
+      - name: featured
+        label: Hiện ở Trang chủ
+        widget: boolean
+        required: false
+      - name: note
+        label: 'Ghi chú trưng bày (ví dụ: triển lãm đã tham gia)'
+        widget: string
+        required: false
+      - name: note_en
+        label: Ghi chú trưng bày (English)
+        widget: string
+        required: false
+      - name: note_url
+        label: Đường dẫn ghi chú
+        widget: string
+        required: false
+    - name: more_note
+      label: Lời nhắn cuối danh sách tác phẩm
+      widget: text
+      required: false
+    - name: more_note_en
+      label: Lời nhắn cuối danh sách tác phẩm (English)
+      widget: text
+      required: false
+    - name: more_button
+      label: Chữ trên nút liên hệ
+      widget: string
+      required: false
+    - name: more_button_en
+      label: Chữ trên nút liên hệ (English)
+      widget: string
+      required: false
+  - name: awards
+    label: Giải thưởng
+    file: content/awards.json
+    fields:
+    - name: items
+      label: Danh sách giải thưởng (mới nhất lên đầu)
+      widget: list
+      summary: '{{fields.year}} – {{fields.title}}'
+      fields:
+      - name: year
+        label: Năm
+        widget: string
+      - name: title
+        label: Tên giải thưởng
+        widget: string
+      - name: title_en
+        label: Tên giải thưởng (English)
+        widget: string
+        required: false
+      - name: org
+        label: Đơn vị trao giải
+        widget: string
+      - name: org_en
+        label: Đơn vị trao giải (English)
+        widget: string
+        required: false
+      - name: url
+        label: Link bài báo / chứng nhận (nếu có)
+        widget: string
+        required: false
+      - name: image
+        label: Ảnh minh họa (nếu có)
+        widget: image
+        required: false
+      - name: image_alt
+        label: Mô tả ảnh
+        widget: string
+        required: false
+      - name: image_alt_en
+        label: Mô tả ảnh (English)
+        widget: string
+        required: false
+  - name: exhibitions
+    label: Triển lãm
+    file: content/exhibitions.json
+    fields:
+    - name: solo
+      label: Triển lãm cá nhân
+      widget: list
+      summary: '{{fields.date}} – {{fields.title}}'
+      fields:
+      - name: date
+        label: Thời gian
+        widget: string
+      - name: title
+        label: Tên
+        widget: string
+      - name: title_en
+        label: Tên (English)
+        widget: string
+        required: false
+      - name: detail
+        label: Chi tiết
+        widget: text
+        required: false
+      - name: detail_en
+        label: Chi tiết (English)
+        widget: text
+        required: false
+      - name: tag
+        label: Nhãn
+        widget: string
+        required: false
+      - name: tag_en
+        label: Nhãn (English)
+        widget: string
+        required: false
+      - name: url
+        label: Đường dẫn
+        widget: string
+        required: false
+    - name: group
+      label: Triển lãm nhóm
+      widget: list
+      summary: '{{fields.date}} – {{fields.title}}'
+      fields:
+      - name: date
+        label: Thời gian
+        widget: string
+      - name: title
+        label: Tên
+        widget: string
+      - name: title_en
+        label: Tên (English)
+        widget: string
+        required: false
+      - name: detail
+        label: Chi tiết
+        widget: text
+        required: false
+      - name: detail_en
+        label: Chi tiết (English)
+        widget: text
+        required: false
+      - name: tag
+        label: Nhãn
+        widget: string
+        required: false
+      - name: tag_en
+        label: Nhãn (English)
+        widget: string
+        required: false
+      - name: url
+        label: Đường dẫn
+        widget: string
+        required: false
+      - name: image
+        label: Ảnh minh họa (nếu có)
+        widget: image
+        required: false
+      - name: image_alt
+        label: Mô tả ảnh
+        widget: string
+        required: false
+      - name: image_alt_en
+        label: Mô tả ảnh (English)
+        widget: string
+        required: false
+  - name: activities
+    label: Hoạt động & Truyền thông
+    file: content/activities.json
+    fields:
+    - name: workshops
+      label: Workshop, trại sáng tác, hoạt động chuyên môn
+      widget: list
+      summary: '{{fields.date}} – {{fields.title}}'
+      fields:
+      - name: date
+        label: Thời gian
+        widget: string
+      - name: title
+        label: Tên
+        widget: string
+      - name: title_en
+        label: Tên (English)
+        widget: string
+        required: false
+      - name: detail
+        label: Chi tiết
+        widget: text
+        required: false
+      - name: detail_en
+        label: Chi tiết (English)
+        widget: text
+        required: false
+      - name: tag
+        label: Nhãn
+        widget: string
+        required: false
+      - name: tag_en
+        label: Nhãn (English)
+        widget: string
+        required: false
+      - name: url
+        label: Đường dẫn
+        widget: string
+        required: false
+    - name: conferences
+      label: Hội thảo khoa học
+      widget: list
+      summary: '{{fields.date}} – {{fields.title}}'
+      fields:
+      - name: date
+        label: Thời gian
+        widget: string
+      - name: title
+        label: Tên
+        widget: string
+      - name: title_en
+        label: Tên (English)
+        widget: string
+        required: false
+      - name: detail
+        label: Chi tiết
+        widget: text
+        required: false
+      - name: detail_en
+        label: Chi tiết (English)
+        widget: text
+        required: false
+      - name: tag
+        label: Nhãn
+        widget: string
+        required: false
+      - name: tag_en
+        label: Nhãn (English)
+        widget: string
+        required: false
+      - name: url
+        label: Đường dẫn
+        widget: string
+        required: false
+    - name: press
+      label: Báo chí & truyền hình
+      widget: list
+      fields:
+      - name: date
+        label: Ngày
+        widget: string
+      - name: type
+        label: Loại
+        widget: string
+        required: false
+        hint: Báo in, Báo điện tử, Truyền hình, Phỏng vấn
+      - name: type_en
+        label: Loại (English)
+        widget: string
+        required: false
+      - name: title
+        label: Tiêu đề
+        widget: string
+      - name: title_en
+        label: Tên bài báo dịch tiếng Anh (hiện trong ngoặc)
+        widget: string
+        required: false
+      - name: outlet
+        label: Tên báo / đài
+        widget: string
+      - name: outlet_en
+        label: Tên báo / đài (English)
+        widget: string
+        required: false
+      - name: url
+        label: Đường dẫn
+        widget: string
+        required: false
+    - name: photos
+      label: Hình ảnh hoạt động nổi bật (ảnh quan trọng xếp trên cùng)
+      widget: list
+      required: false
+      summary: '{{fields.title}}'
+      fields:
+      - name: image
+        label: Ảnh
+        widget: image
+      - name: title
+        label: Chú thích
+        widget: string
+      - name: title_en
+        label: Chú thích (English)
+        widget: string
+        required: false
+      - name: detail
+        label: Sự kiện, địa điểm, thời gian
+        widget: string
+      - name: detail_en
+        label: Sự kiện, địa điểm, thời gian (English)
+        widget: string
+        required: false
+    - name: certificates
+      label: Tư liệu chứng nhận (ảnh)
+      widget: list
+      summary: '{{fields.title}}'
+      fields:
+      - name: image
+        label: Ảnh
+        widget: image
+      - name: title
+        label: Tên chứng nhận
+        widget: string
+      - name: title_en
+        label: Tên chứng nhận (English)
+        widget: string
+        required: false
+      - name: detail
+        label: Đơn vị, thời gian
+        widget: string
+      - name: detail_en
+        label: Đơn vị, thời gian (English)
+        widget: string
+        required: false
+    - name: community_lead
+      label: Phục vụ cộng đồng – lời dẫn
+      widget: text
+      required: false
+    - name: community_lead_en
+      label: Phục vụ cộng đồng – lời dẫn (English)
+      widget: text
+      required: false
+    - name: community
+      label: Phục vụ cộng đồng – danh sách
+      widget: list
+      summary: '{{fields.date}} – {{fields.title}}'
+      fields:
+      - name: date
+        label: Thời gian
+        widget: string
+      - name: title
+        label: Tên
+        widget: string
+      - name: title_en
+        label: Tên (English)
+        widget: string
+        required: false
+      - name: detail
+        label: Chi tiết
+        widget: text
+        required: false
+      - name: detail_en
+        label: Chi tiết (English)
+        widget: text
+        required: false
+      - name: tag
+        label: Nhãn
+        widget: string
+        required: false
+      - name: tag_en
+        label: Nhãn (English)
+        widget: string
+        required: false
+      - name: url
+        label: Đường dẫn
+        widget: string
+        required: false
+    - name: community_photos
+      label: Phục vụ cộng đồng – hình ảnh
+      widget: list
+      required: false
+      summary: '{{fields.title}}'
+      fields:
+      - name: image
+        label: Ảnh
+        widget: image
+      - name: title
+        label: Chú thích
+        widget: string
+      - name: title_en
+        label: Chú thích (English)
+        widget: string
+        required: false
+      - name: detail
+        label: Sự kiện, địa điểm, thời gian
+        widget: string
+      - name: detail_en
+        label: Sự kiện, địa điểm, thời gian (English)
+        widget: string
+        required: false
+    - name: press_photos
+      label: Báo chí & truyền hình – hình ảnh
+      widget: list
+      required: false
+      summary: '{{fields.title}}'
+      fields:
+      - name: image
+        label: Ảnh
+        widget: image
+      - name: title
+        label: Chú thích
+        widget: string
+      - name: title_en
+        label: Chú thích (English)
+        widget: string
+        required: false
+      - name: detail
+        label: Sự kiện, địa điểm, thời gian
+        widget: string
+      - name: detail_en
+        label: Sự kiện, địa điểm, thời gian (English)
+        widget: string
+        required: false
+  - name: teaching
+    label: Giảng dạy
+    file: content/teaching.json
+    fields:
+    - name: lead
+      label: Câu dẫn
+      widget: text
+    - name: lead_en
+      label: Câu dẫn (English)
+      widget: text
+      required: false
+    - name: positions
+      label: Vị trí giảng dạy
+      widget: list
+      summary: '{{fields.date}} – {{fields.title}}'
+      fields:
+      - name: date
+        label: Thời gian
+        widget: string
+      - name: title
+        label: Tên
+        widget: string
+      - name: title_en
+        label: Tên (English)
+        widget: string
+        required: false
+      - name: detail
+        label: Chi tiết
+        widget: text
+        required: false
+      - name: detail_en
+        label: Chi tiết (English)
+        widget: text
+        required: false
+      - name: tag
+        label: Nhãn
+        widget: string
+        required: false
+      - name: tag_en
+        label: Nhãn (English)
+        widget: string
+        required: false
+      - name: url
+        label: Đường dẫn
+        widget: string
+        required: false
+    - name: courses
+      label: Học phần giảng dạy
+      widget: list
+      summary: '{{fields.vi}}'
+      fields:
+      - name: vi
+        label: Tên học phần
+        widget: string
+      - name: en
+        label: Tên tiếng Anh
+        widget: string
+        required: false
+      - name: url
+        label: Link xem bài sinh viên (Drive, Facebook, Behance… – nếu có)
+        widget: string
+        required: false
+        hint: Dán đường dẫn đầy đủ bắt đầu bằng https://. Có link thì trên web hiện nút "Xem bài sinh viên".
+    - name: training
+      label: Bồi dưỡng giáo viên phổ thông
+      widget: list
+      required: false
+      fields:
+      - name: vi
+        label: Nội dung
+        widget: string
+      - name: en
+        label: Tiếng Anh (English)
+        widget: string
+        required: false
+    - name: approach_lead
+      label: Phương pháp – câu dẫn
+      widget: text
+    - name: approach_lead_en
+      label: Phương pháp – câu dẫn (English)
+      widget: text
+      required: false
+    - name: approach
+      label: Phương pháp – nội dung
+      widget: text
+    - name: approach_en
+      label: Phương pháp – nội dung (English)
+      widget: text
+      required: false
+    - name: digital
+      label: Công nghệ số & AI
+      widget: text
+    - name: digital_en
+      label: Công nghệ số & AI (English)
+      widget: text
+      required: false
+    - name: supervision
+      label: Hướng dẫn sinh viên NCKH
+      widget: list
+      fields:
+      - name: year
+        label: Năm
+        widget: string
+      - name: title
+        label: Tên đề tài
+        widget: string
+      - name: title_en
+        label: Tên đề tài (English)
+        widget: string
+        required: false
+      - name: result
+        label: Kết quả / giải thưởng
+        widget: string
+        required: false
+      - name: result_en
+        label: Kết quả / giải thưởng (English)
+        widget: string
+        required: false
+    - name: photos
+      label: Ảnh giảng dạy (ảnh xếp trên hiện trước)
+      widget: list
+      required: false
+      summary: '{{fields.title}}'
+      fields:
+      - name: image
+        label: Ảnh
+        widget: image
+      - name: title
+        label: Chú thích
+        widget: string
+      - name: title_en
+        label: Chú thích (English)
+        widget: string
+        required: false
+      - name: detail
+        label: Sự kiện, địa điểm, thời gian
+        widget: string
+      - name: detail_en
+        label: Sự kiện, địa điểm, thời gian (English)
+        widget: string
+        required: false
+    - name: training_photos
+      label: Ảnh bồi dưỡng giáo viên phổ thông (ảnh xếp trên hiện trước)
+      widget: list
+      required: false
+      summary: '{{fields.title}}'
+      fields:
+      - name: image
+        label: Ảnh
+        widget: image
+      - name: title
+        label: Chú thích
+        widget: string
+      - name: title_en
+        label: Chú thích (English)
+        widget: string
+        required: false
+      - name: detail
+        label: Sự kiện, địa điểm, thời gian
+        widget: string
+      - name: detail_en
+        label: Sự kiện, địa điểm, thời gian (English)
+        widget: string
+        required: false
+  - name: student_work
+    label: Bài sinh viên (trang trưng bày)
+    file: content/student_work.json
+    fields:
+    - name: lead
+      label: Câu dẫn đầu trang
+      widget: text
+      required: false
+    - name: lead_en
+      label: Câu dẫn đầu trang (English)
+      widget: text
+      required: false
+    - name: groups
+      label: Bài sinh viên theo học phần
+      label_singular: học phần
+      widget: list
+      required: false
+      summary: '{{fields.course}}'
+      hint: Ghi tên học phần đúng y như ở mục "Học phần giảng dạy" (trang Giảng dạy) để nút "Xem bài sinh viên" tự hiện ở học phần đó.
+      fields:
+      - name: course
+        label: Tên học phần
+        widget: string
+      - name: course_en
+        label: Tên học phần (English)
+        widget: string
+        required: false
+      - name: layout
+        label: Kiểu trình bày
+        widget: select
+        required: false
+        default: vuong
+        options:
+        - {label: "Lưới ô vuông (ảnh cắt vuông đều nhau)", value: vuong}
+        - {label: "Hàng đều (ảnh ngang, dọc cùng chiều cao, hiện trọn không cắt)", value: hang}
+      - name: cover
+        label: Ảnh bìa học phần (không bắt buộc)
+        widget: image
+        required: false
+        hint: Để trống thì lấy bài đầu tiên làm ảnh bìa trên trang Giảng dạy.
+      - name: intro
+        label: Giới thiệu ngắn (yêu cầu bài, năm học…)
+        widget: text
+        required: false
+      - name: intro_en
+        label: Giới thiệu ngắn (English)
+        widget: text
+        required: false
+      - name: photos
+        label: Ảnh bài sinh viên (hiện thành lưới ô vuông; ảnh xếp trên hiện trước)
+        widget: list
+        required: false
+        summary: '{{fields.title}}'
+        fields:
+        - name: image
+          label: Ảnh
+          widget: image
+        - name: thumb
+          label: Ảnh ô vuông đã cắt sẵn (không bắt buộc)
+          widget: image
+          required: false
+          hint: Để trống thì web tự cắt ảnh thành ô vuông ở giữa. Bấm vào ô vẫn xem ảnh gốc đầy đủ.
+        - name: title
+          label: Tên bài / tên sinh viên
+          widget: string
+          required: false
+          hint: Không bắt buộc. Trên web ảnh hiện thành ô vuông, không có chữ.
+        - name: title_en
+          label: Tên bài / tên sinh viên (English)
+          widget: string
+          required: false
+        - name: detail
+          label: Chất liệu, kích thước, năm
+          widget: string
+          required: false
+        - name: detail_en
+          label: Chất liệu, kích thước, năm (English)
+          widget: string
+          required: false
+  - name: contact
+    label: Liên hệ
+    file: content/contact.json
+    fields:
+    - name: lead
+      label: Câu dẫn
+      widget: string
+    - name: lead_en
+      label: Câu dẫn (English)
+      widget: string
+      required: false
+    - name: email
+      label: Email công việc
+      widget: string
+      required: false
+    - name: unit
+      label: Đơn vị công tác
+      widget: text
+    - name: unit_en
+      label: Đơn vị công tác (English)
+      widget: text
+      required: false
+    - name: scv
+      label: Lý lịch khoa học (đường dẫn)
+      widget: string
+      required: false
+      hint: https://scv.udn.vn/...
+    - name: orcid
+      label: ORCID (đường dẫn)
+      widget: string
+      required: false
+      hint: https://orcid.org/0000-...
+    - name: scholar
+      label: Google Scholar (đường dẫn)
+      widget: string
+      required: false
+    - name: researchgate
+      label: ResearchGate (đường dẫn)
+      widget: string
+      required: false
+    - name: membership
+      label: Hội nghề nghiệp
+      widget: string
+      required: false
+    - name: membership_en
+      label: Hội nghề nghiệp (English)
+      widget: string
+      required: false
+    - name: others
+      label: Kênh khác (Facebook, Instagram…)
+      widget: list
+      fields:
+      - name: label
+        label: Tên kênh
+        widget: string
+      - name: label_en
+        label: Tên kênh (English)
+        widget: string
+        required: false
+      - name: url
+        label: Đường dẫn
+        widget: string

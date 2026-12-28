@@ -1,0 +1,415 @@
+{
+  "lead": "Một số bài thực hành tiêu biểu của sinh viên trong các học phần do TS. Trầm Thị Trạch Oanh giảng dạy và hướng dẫn.",
+  "lead_en": "Selected student work from courses taught and supervised by Dr. Trầm Thị Trạch Oanh.",
+  "groups": [
+    {
+      "course": "Định luật xa gần",
+      "course_en": "Perspective",
+      "intro": "Bài thực hành của sinh viên trong học phần Định luật xa gần do TS. Trầm Thị Trạch Oanh giảng dạy và hướng dẫn.",
+      "intro_en": "Student exercises from the Perspective course taught and supervised by Dr. Trầm Thị Trạch Oanh.",
+      "photos": [
+        {
+          "image": "/assets/img/uploads/sinh-vien/dinh-luat-xa-gan-01.jpg",
+          "title": "",
+          "title_en": "",
+          "detail": "",
+          "detail_en": "",
+          "thumb": "/assets/img/uploads/sinh-vien/vuong/dinh-luat-xa-gan-01.jpg"
+        },
+        {
+          "image": "/assets/img/uploads/sinh-vien/dinh-luat-xa-gan-02.jpg",
+          "title": "",
+          "title_en": "",
+          "detail": "",
+          "detail_en": "",
+          "thumb": "/assets/img/uploads/sinh-vien/vuong/dinh-luat-xa-gan-02.jpg"
+        },
+        {
+          "image": "/assets/img/uploads/sinh-vien/dinh-luat-xa-gan-03.jpg",
+          "title": "",
+          "title_en": "",
+          "detail": "",
+          "detail_en": "",
+          "thumb": "/assets/img/uploads/sinh-vien/vuong/dinh-luat-xa-gan-03.jpg"
+        },
+        {
+          "image": "/assets/img/uploads/sinh-vien/dinh-luat-xa-gan-04.jpg",
+          "title": "",
+          "title_en": "",
+          "detail": "",
+          "detail_en": "",
+          "thumb": "/assets/img/uploads/sinh-vien/vuong/dinh-luat-xa-gan-04.jpg"
+        },
+        {
+          "image": "/assets/img/uploads/sinh-vien/dinh-luat-xa-gan-05.jpg",
+          "title": "",
+          "title_en": "",
+          "detail": "",
+          "detail_en": "",
+          "thumb": "/assets/img/uploads/sinh-vien/vuong/dinh-luat-xa-gan-05.jpg"
+        },
+        {
+          "image": "/assets/img/uploads/sinh-vien/dinh-luat-xa-gan-06.jpg",
+          "title": "",
+          "title_en": "",
+          "detail": "",
+          "detail_en": "",
+          "thumb": "/assets/img/uploads/sinh-vien/vuong/dinh-luat-xa-gan-06.jpg"
+        },
+        {
+          "image": "/assets/img/uploads/sinh-vien/dinh-luat-xa-gan-07.jpg",
+          "title": "",
+          "title_en": "",
+          "detail": "",
+          "detail_en": "",
+          "thumb": "/assets/img/uploads/sinh-vien/vuong/dinh-luat-xa-gan-07.jpg"
+        },
+        {
+          "image": "/assets/img/uploads/sinh-vien/dinh-luat-xa-gan-08.jpg",
+          "title": "",
+          "title_en": "",
+          "detail": "",
+          "detail_en": "",
+          "thumb": "/assets/img/uploads/sinh-vien/vuong/dinh-luat-xa-gan-08.jpg"
+        },
+        {
+          "image": "/assets/img/uploads/sinh-vien/dinh-luat-xa-gan-09.jpg",
+          "title": "",
+          "title_en": "",
+          "detail": "",
+          "detail_en": "",
+          "thumb": "/assets/img/uploads/sinh-vien/vuong/dinh-luat-xa-gan-09.jpg"
+        },
+        {
+          "image": "/assets/img/uploads/sinh-vien/dinh-luat-xa-gan-10.jpg",
+          "title": "",
+          "title_en": "",
+          "detail": "",
+          "detail_en": "",
+          "thumb": "/assets/img/uploads/sinh-vien/vuong/dinh-luat-xa-gan-10.jpg"
+        },
+        {
+          "image": "/assets/img/uploads/sinh-vien/dinh-luat-xa-gan-11.jpg",
+          "title": "",
+          "title_en": "",
+          "detail": "",
+          "detail_en": "",
+          "thumb": "/assets/img/uploads/sinh-vien/vuong/dinh-luat-xa-gan-11.jpg"
+        },
+        {
+          "image": "/assets/img/uploads/sinh-vien/dinh-luat-xa-gan-12.jpg",
+          "title": "",
+          "title_en": "",
+          "detail": "",
+          "detail_en": "",
+          "thumb": "/assets/img/uploads/sinh-vien/vuong/dinh-luat-xa-gan-12.jpg"
+        },
+        {
+          "image": "/assets/img/uploads/sinh-vien/dinh-luat-xa-gan-13.jpg",
+          "title": "",
+          "title_en": "",
+          "detail": "",
+          "detail_en": "",
+          "thumb": "/assets/img/uploads/sinh-vien/vuong/dinh-luat-xa-gan-13.jpg"
+        },
+        {
+          "image": "/assets/img/uploads/sinh-vien/dinh-luat-xa-gan-14.jpg",
+          "title": "",
+          "title_en": "",
+          "detail": "",
+          "detail_en": "",
+          "thumb": "/assets/img/uploads/sinh-vien/vuong/dinh-luat-xa-gan-14.jpg"
+        },
+        {
+          "image": "/assets/img/uploads/sinh-vien/dinh-luat-xa-gan-15.jpg",
+          "title": "",
+          "title_en": "",
+          "detail": "",
+          "detail_en": "",
+          "thumb": "/assets/img/uploads/sinh-vien/vuong/dinh-luat-xa-gan-15.jpg"
+        },
+        {
+          "image": "/assets/img/uploads/sinh-vien/dinh-luat-xa-gan-16.jpg",
+          "title": "",
+          "title_en": "",
+          "detail": "",
+          "detail_en": "",
+          "thumb": "/assets/img/uploads/sinh-vien/vuong/dinh-luat-xa-gan-16.jpg"
+        },
+        {
+          "image": "/assets/img/uploads/sinh-vien/dinh-luat-xa-gan-17.jpg",
+          "title": "",
+          "title_en": "",
+          "detail": "",
+          "detail_en": "",
+          "thumb": "/assets/img/uploads/sinh-vien/vuong/dinh-luat-xa-gan-17.jpg"
+        },
+        {
+          "image": "/assets/img/uploads/sinh-vien/dinh-luat-xa-gan-18.jpg",
+          "title": "",
+          "title_en": "",
+          "detail": "",
+          "detail_en": "",
+          "thumb": "/assets/img/uploads/sinh-vien/vuong/dinh-luat-xa-gan-18.jpg"
+        },
+        {
+          "image": "/assets/img/uploads/sinh-vien/dinh-luat-xa-gan-19.jpg",
+          "title": "",
+          "title_en": "",
+          "detail": "",
+          "detail_en": "",
+          "thumb": "/assets/img/uploads/sinh-vien/vuong/dinh-luat-xa-gan-19.jpg"
+        },
+        {
+          "image": "/assets/img/uploads/sinh-vien/dinh-luat-xa-gan-20.jpg",
+          "title": "",
+          "title_en": "",
+          "detail": "",
+          "detail_en": "",
+          "thumb": "/assets/img/uploads/sinh-vien/vuong/dinh-luat-xa-gan-20.jpg"
+        },
+        {
+          "image": "/assets/img/uploads/sinh-vien/dinh-luat-xa-gan-21.jpg",
+          "title": "",
+          "title_en": "",
+          "detail": "",
+          "detail_en": "",
+          "thumb": "/assets/img/uploads/sinh-vien/vuong/dinh-luat-xa-gan-21.jpg"
+        }
+      ]
+    },
+    {
+      "course": "Nghiên cứu Giải phẫu tạo hình",
+      "course_en": "Artistic Anatomy",
+      "intro": "Bài thực hành của sinh viên trong học phần Nghiên cứu Giải phẫu tạo hình do TS. Trầm Thị Trạch Oanh giảng dạy và hướng dẫn.",
+      "intro_en": "Student exercises from the Artistic Anatomy course taught and supervised by Dr. Trầm Thị Trạch Oanh.",
+      "photos": [
+        {
+          "image": "/assets/img/uploads/sinh-vien/giai-phau-tao-hinh-01.jpg",
+          "thumb": "/assets/img/uploads/sinh-vien/vuong/giai-phau-tao-hinh-01.jpg",
+          "title": "",
+          "title_en": "",
+          "detail": "",
+          "detail_en": ""
+        },
+        {
+          "image": "/assets/img/uploads/sinh-vien/giai-phau-tao-hinh-02.jpg",
+          "thumb": "/assets/img/uploads/sinh-vien/vuong/giai-phau-tao-hinh-02.jpg",
+          "title": "",
+          "title_en": "",
+          "detail": "",
+          "detail_en": ""
+        },
+        {
+          "image": "/assets/img/uploads/sinh-vien/giai-phau-tao-hinh-03.jpg",
+          "thumb": "/assets/img/uploads/sinh-vien/vuong/giai-phau-tao-hinh-03.jpg",
+          "title": "",
+          "title_en": "",
+          "detail": "",
+          "detail_en": ""
+        },
+        {
+          "image": "/assets/img/uploads/sinh-vien/giai-phau-tao-hinh-04.jpg",
+          "thumb": "/assets/img/uploads/sinh-vien/vuong/giai-phau-tao-hinh-04.jpg",
+          "title": "",
+          "title_en": "",
+          "detail": "",
+          "detail_en": ""
+        },
+        {
+          "image": "/assets/img/uploads/sinh-vien/giai-phau-tao-hinh-05.jpg",
+          "thumb": "/assets/img/uploads/sinh-vien/vuong/giai-phau-tao-hinh-05.jpg",
+          "title": "",
+          "title_en": "",
+          "detail": "",
+          "detail_en": ""
+        },
+        {
+          "image": "/assets/img/uploads/sinh-vien/giai-phau-tao-hinh-06.jpg",
+          "thumb": "/assets/img/uploads/sinh-vien/vuong/giai-phau-tao-hinh-06.jpg",
+          "title": "",
+          "title_en": "",
+          "detail": "",
+          "detail_en": ""
+        },
+        {
+          "image": "/assets/img/uploads/sinh-vien/giai-phau-tao-hinh-07.jpg",
+          "thumb": "/assets/img/uploads/sinh-vien/vuong/giai-phau-tao-hinh-07.jpg",
+          "title": "",
+          "title_en": "",
+          "detail": "",
+          "detail_en": ""
+        },
+        {
+          "image": "/assets/img/uploads/sinh-vien/giai-phau-tao-hinh-08.jpg",
+          "thumb": "/assets/img/uploads/sinh-vien/vuong/giai-phau-tao-hinh-08.jpg",
+          "title": "",
+          "title_en": "",
+          "detail": "",
+          "detail_en": ""
+        },
+        {
+          "image": "/assets/img/uploads/sinh-vien/giai-phau-tao-hinh-09.jpg",
+          "thumb": "/assets/img/uploads/sinh-vien/vuong/giai-phau-tao-hinh-09.jpg",
+          "title": "",
+          "title_en": "",
+          "detail": "",
+          "detail_en": ""
+        },
+        {
+          "image": "/assets/img/uploads/sinh-vien/giai-phau-tao-hinh-10.jpg",
+          "thumb": "/assets/img/uploads/sinh-vien/vuong/giai-phau-tao-hinh-10.jpg",
+          "title": "",
+          "title_en": "",
+          "detail": "",
+          "detail_en": ""
+        },
+        {
+          "image": "/assets/img/uploads/sinh-vien/giai-phau-tao-hinh-11.jpg",
+          "thumb": "/assets/img/uploads/sinh-vien/vuong/giai-phau-tao-hinh-11.jpg",
+          "title": "",
+          "title_en": "",
+          "detail": "",
+          "detail_en": ""
+        }
+      ]
+    },
+    {
+      "course": "Bố cục sáng tạo",
+      "course_en": "Creative Composition",
+      "layout": "hang",
+      "intro": "Sản phẩm bài học của sinh viên trong học phần Bố cục sáng tạo do TS. Trầm Thị Trạch Oanh giảng dạy và hướng dẫn.",
+      "intro_en": "Student projects from the Creative Composition course taught and supervised by Dr. Trầm Thị Trạch Oanh.",
+      "photos": [
+        {
+          "image": "/assets/img/uploads/sinh-vien/bo-cuc-sang-tao-01.jpg",
+          "thumb": "/assets/img/uploads/sinh-vien/vuong/bo-cuc-sang-tao-01.jpg",
+          "title": "",
+          "title_en": "",
+          "detail": "",
+          "detail_en": ""
+        },
+        {
+          "image": "/assets/img/uploads/sinh-vien/bo-cuc-sang-tao-02.jpg",
+          "thumb": "/assets/img/uploads/sinh-vien/vuong/bo-cuc-sang-tao-02.jpg",
+          "title": "",
+          "title_en": "",
+          "detail": "",
+          "detail_en": ""
+        },
+        {
+          "image": "/assets/img/uploads/sinh-vien/bo-cuc-sang-tao-03.jpg",
+          "thumb": "/assets/img/uploads/sinh-vien/vuong/bo-cuc-sang-tao-03.jpg",
+          "title": "",
+          "title_en": "",
+          "detail": "",
+          "detail_en": ""
+        },
+        {
+          "image": "/assets/img/uploads/sinh-vien/bo-cuc-sang-tao-04.jpg",
+          "thumb": "/assets/img/uploads/sinh-vien/vuong/bo-cuc-sang-tao-04.jpg",
+          "title": "",
+          "title_en": "",
+          "detail": "",
+          "detail_en": ""
+        },
+        {
+          "image": "/assets/img/uploads/sinh-vien/bo-cuc-sang-tao-05.jpg",
+          "thumb": "/assets/img/uploads/sinh-vien/vuong/bo-cuc-sang-tao-05.jpg",
+          "title": "",
+          "title_en": "",
+          "detail": "",
+          "detail_en": ""
+        },
+        {
+          "image": "/assets/img/uploads/sinh-vien/bo-cuc-sang-tao-06.jpg",
+          "thumb": "/assets/img/uploads/sinh-vien/vuong/bo-cuc-sang-tao-06.jpg",
+          "title": "",
+          "title_en": "",
+          "detail": "",
+          "detail_en": ""
+        },
+        {
+          "image": "/assets/img/uploads/sinh-vien/bo-cuc-sang-tao-07.jpg",
+          "thumb": "/assets/img/uploads/sinh-vien/vuong/bo-cuc-sang-tao-07.jpg",
+          "title": "",
+          "title_en": "",
+          "detail": "",
+          "detail_en": ""
+        },
+        {
+          "image": "/assets/img/uploads/sinh-vien/bo-cuc-sang-tao-08.jpg",
+          "thumb": "/assets/img/uploads/sinh-vien/vuong/bo-cuc-sang-tao-08.jpg",
+          "title": "",
+          "title_en": "",
+          "detail": "",
+          "detail_en": ""
+        },
+        {
+          "image": "/assets/img/uploads/sinh-vien/bo-cuc-sang-tao-09.jpg",
+          "thumb": "/assets/img/uploads/sinh-vien/vuong/bo-cuc-sang-tao-09.jpg",
+          "title": "",
+          "title_en": "",
+          "detail": "",
+          "detail_en": ""
+        },
+        {
+          "image": "/assets/img/uploads/sinh-vien/bo-cuc-sang-tao-10.jpg",
+          "thumb": "/assets/img/uploads/sinh-vien/vuong/bo-cuc-sang-tao-10.jpg",
+          "title": "",
+          "title_en": "",
+          "detail": "",
+          "detail_en": ""
+        },
+        {
+          "image": "/assets/img/uploads/sinh-vien/bo-cuc-sang-tao-11.jpg",
+          "thumb": "/assets/img/uploads/sinh-vien/vuong/bo-cuc-sang-tao-11.jpg",
+          "title": "",
+          "title_en": "",
+          "detail": "",
+          "detail_en": ""
+        },
+        {
+          "image": "/assets/img/uploads/sinh-vien/bo-cuc-sang-tao-12.jpg",
+          "thumb": "/assets/img/uploads/sinh-vien/vuong/bo-cuc-sang-tao-12.jpg",
+          "title": "",
+          "title_en": "",
+          "detail": "",
+          "detail_en": ""
+        },
+        {
+          "image": "/assets/img/uploads/sinh-vien/bo-cuc-sang-tao-13.jpg",
+          "thumb": "/assets/img/uploads/sinh-vien/vuong/bo-cuc-sang-tao-13.jpg",
+          "title": "",
+          "title_en": "",
+          "detail": "",
+          "detail_en": ""
+        },
+        {
+          "image": "/assets/img/uploads/sinh-vien/bo-cuc-sang-tao-14.jpg",
+          "thumb": "/assets/img/uploads/sinh-vien/vuong/bo-cuc-sang-tao-14.jpg",
+          "title": "",
+          "title_en": "",
+          "detail": "",
+          "detail_en": ""
+        },
+        {
+          "image": "/assets/img/uploads/sinh-vien/bo-cuc-sang-tao-15.jpg",
+          "thumb": "/assets/img/uploads/sinh-vien/vuong/bo-cuc-sang-tao-15.jpg",
+          "title": "",
+          "title_en": "",
+          "detail": "",
+          "detail_en": ""
+        },
+        {
+          "image": "/assets/img/uploads/sinh-vien/bo-cuc-sang-tao-16.jpg",
+          "thumb": "/assets/img/uploads/sinh-vien/vuong/bo-cuc-sang-tao-16.jpg",
+          "title": "",
+          "title_en": "",
+          "detail": "",
+          "detail_en": ""
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+/* Tương tác nhỏ cho website: menu di động, bộ lọc tác phẩm, xem ảnh phóng to, hiệu ứng xuất hiện. */
+{
+  // Menu trên điện thoại
+  const btn = document.querySelector('.menu-btn');
+  const nav = document.getElementById('nav');
+  if (btn && nav) {
+    btn.addEventListener('click', () => {
+      const open = nav.classList.toggle('open');
+      btn.setAttribute('aria-expanded', open);
+    });
+  }
+
+  // Bộ lọc tác phẩm theo kỹ thuật (trang Tác phẩm)
+  const filters = document.querySelectorAll('.filters button');
+  filters.forEach(b => b.addEventListener('click', () => {
+    const f = b.dataset.f;
+    filters.forEach(x => x.setAttribute('aria-pressed', x === b));
+    document.querySelectorAll('.gallery .work').forEach(w => {
+      w.hidden = !(f === 'all' || (w.dataset.k || '').split(' ').includes(f));
+    });
+  }));
+
+  // Xem ảnh tác phẩm / chứng nhận phóng to
+  const lb = document.querySelector('dialog.lb');
+  if (lb && lb.showModal) {
+    const img = lb.querySelector('img'), cap = lb.querySelector('p');
+    document.querySelectorAll('button.zoom').forEach(b => b.addEventListener('click', () => {
+      const i = b.querySelector('img');
+      img.src = b.dataset.full || i.src; img.alt = i.alt;
+      const fc = b.closest('figure')?.querySelector('figcaption'); cap.textContent = (fc ? fc.innerText : i.alt).trim().replace(/\s*\n+\s*/g, ' · ');
+      lb.showModal();
+    }));
+    lb.querySelector('button').addEventListener('click', () => lb.close());
+    lb.addEventListener('click', e => { if (e.target === lb) lb.close(); });
+  }
+
+  // Hiệu ứng xuất hiện nhẹ khi cuộn
+  const els = document.querySelectorAll('.reveal');
+  if ('IntersectionObserver' in window) {
+    const io = new IntersectionObserver(es => es.forEach(e => {
+      if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); }
+    }), { rootMargin: '0px 0px -8% 0px' });
+    els.forEach(el => io.observe(el));
+  } else els.forEach(el => el.classList.add('in'));
+
+  const y = document.getElementById('year');
+  if (y) y.textContent = new Date().getFullYear();
+}

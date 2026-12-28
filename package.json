@@ -1,0 +1,7 @@
+{
+  "name": "website-tram-thi-trach-oanh",
+  "private": true,
+  "description": "Website hồ sơ cá nhân TS. Trầm Thị Trạch Oanh",
+  "scripts": { "build": "node build.js" },
+  "engines": { "node": ">=18" }
+}
