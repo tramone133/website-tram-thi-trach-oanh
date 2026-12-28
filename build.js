@@ -389,8 +389,6 @@ ${HF.image ? `<section class="band"><div class="wrap feature">
 
 ${has(S.gallery) ? section(true, 'Highlights in pictures', 'Hình ảnh nổi bật', 'Highlights in pictures', `${photoGrid(S.gallery)}`, true) : ''}
 
-${section(!has(S.gallery), 'News', 'Hoạt động mới', 'Latest news', timeline((NEWS.items || []).map(n => row(n)), { olive: true }))}
-
 ${featured.length ? `<section class="band tint"><div class="wrap">
   <p class="kicker">${L('Tác phẩm tiêu biểu · Selected works', 'Selected works · Tác phẩm tiêu biểu')}</p>
   <h2>${L('Tranh in và bookart', 'Prints and bookart')}</h2>
@@ -398,7 +396,8 @@ ${featured.length ? `<section class="band tint"><div class="wrap">
   <p style="margin-top:36px"><a class="more" href="artworks.html">${L('Toàn bộ tác phẩm, triển lãm và giải thưởng', 'All artworks, exhibitions and awards')}</a></p>
 </div></section>
 ${lb}` : ''}
-`, { ld: true });
+
+${section(false, 'News', 'Hoạt động mới', 'Latest news', timeline((NEWS.items || []).map(n => row(n)), { olive: true }))}`, { ld: true });
 
   /* ---------- GIỚI THIỆU ---------- */
   page('about.html', L(`Giới thiệu – ${NAME} | Tiểu sử, đào tạo, công tác`, `About – Dr. ${NAME} | Biography, education, career`),
