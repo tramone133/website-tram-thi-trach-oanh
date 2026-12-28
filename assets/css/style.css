@@ -404,3 +404,11 @@ h3{font-family:var(--sans);font-weight:600;font-size:clamp(18px,1.6vw,21px);colo
 .role:last-child{border-right:0}
 .role p{color:var(--ink)}
 @media(max-width:760px){.roles-grid{gap:14px}.role,.role+.role{padding:22px 20px;border-bottom:0}}
+/* Chữ trong các khối màu & tiêu đề nhỏ: Raleway – thanh mảnh, sang */
+:root{--display:"Raleway","Be Vietnam Pro",system-ui,sans-serif}
+.band h2,h3,.tag,.tag.ol,.nav a[aria-current=page],.btn.solid,.filters button[aria-pressed=true],.band .kicker{font-family:var(--display);font-variant-numeric:lining-nums}
+.band h2{font-weight:500;letter-spacing:.02em}
+h3{font-weight:600;letter-spacing:.01em}
+.tag,.tag.ol{font-weight:600;letter-spacing:.04em}
+.band .kicker{font-weight:600;letter-spacing:.12em}
+.nav a[aria-current=page],.btn.solid,.filters button[aria-pressed=true]{font-weight:600;letter-spacing:.02em}
