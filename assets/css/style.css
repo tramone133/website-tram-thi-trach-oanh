@@ -390,3 +390,10 @@ html::before{background:linear-gradient(90deg,color-mix(in srgb,var(--paper) 80%
   .photos .photo{padding-bottom:22px;background:linear-gradient(90deg,var(--leaf) 0 36px,color-mix(in srgb,var(--leaf) 22%,transparent) 36px 100%) left bottom/100% 1px no-repeat}
   .photos .photo:last-child{background:none;padding-bottom:0}
 }
+/* Trả lại màu xanh rêu ban đầu (nhạt hơn), thêm bóng đổ phía dưới khối, chữ đậm vừa (600) – đồng bộ */
+:root{--leaf:#46644a;--leaf2:#5f7f55;--leaf-grad:linear-gradient(135deg,#3f5c43 0%,#4f6e4c 50%,#6a8a5e 100%)}
+.band h2,.nav a[aria-current=page],.lang span.on,.btn.solid,.filters button[aria-pressed=true]{box-shadow:0 1px 0 rgba(255,255,255,.14) inset,0 6px 10px -4px rgba(30,48,32,.45),0 16px 28px -16px rgba(30,48,32,.55)}
+.tag,.tag.ol{box-shadow:0 3px 6px -3px rgba(30,48,32,.5)}
+.band h2{font-weight:600}
+.nav a[aria-current=page],.lang span.on,.btn.solid,.filters button[aria-pressed=true]{font-weight:600}
+.tag,.tag.ol{font-weight:500}
