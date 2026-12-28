@@ -363,3 +363,4 @@ html::before{background:linear-gradient(90deg,color-mix(in srgb,var(--paper) 80%
 /* Thống nhất: các khối màu dùng xanh rêu đậm gần đen để chữ trắng nổi rõ */
 :root{--leaf:#1d2b20;--leaf2:#2e4232}
 .band h2,.nav a[aria-current=page],.lang span.on{box-shadow:0 10px 24px -14px rgba(10,20,12,.7)}
+.filters button[aria-pressed=true],.btn.solid{background:linear-gradient(135deg,var(--leaf),var(--leaf2));border-color:var(--leaf);color:#fff}
