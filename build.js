@@ -251,8 +251,8 @@ function person() {
 
 /* ---------- khung trang ---------- */
 function page(fn, title, desc, body, opts = {}) {
-  const viUrl = SITE + '/' + (fn === 'index.html' ? '' : fn);
-  const enUrl = SITE + '/en/' + (fn === 'index.html' ? '' : fn);
+  const viUrl = SITE + '/' + (fn === 'index.html' ? '' : fn.replace(/\.html$/, ''));
+  const enUrl = SITE + '/en/' + (fn === 'index.html' ? '' : fn.replace(/\.html$/, ''));
   const url = EN() ? enUrl : viUrl;
   const names = NAVT();
   const navFn = opts.navAs || fn;
@@ -522,7 +522,7 @@ for (const lang of ['vi', 'en']) { LANG = lang; PRE = lang === 'en' ? '../' : ''
 
 /* ---------- sitemap, robots ---------- */
 const urls = [...PAGES, ...EXTRA_PAGES()].flatMap(h => {
-  const p = h === 'index.html' ? '' : h;
+  const p = h === 'index.html' ? '' : h.replace(/\.html$/, ''); // Cloudflare Pages: địa chỉ gọn, không đuôi .html
   const vi = `${SITE}/${p}`, en = `${SITE}/en/${p}`;
   const alt = `\n    <xhtml:link rel="alternate" hreflang="vi" href="${esc(vi)}"/>\n    <xhtml:link rel="alternate" hreflang="en" href="${esc(en)}"/>`;
   return [`  <url><loc>${esc(vi)}</loc>${alt}\n  </url>`, `  <url><loc>${esc(en)}</loc>${alt}\n  </url>`];
