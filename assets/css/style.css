@@ -328,3 +328,9 @@ body::after{transform:scaleX(-1);background-position:left center}
 html::before{background:linear-gradient(90deg,color-mix(in srgb,var(--paper) 80%,transparent) 0%,color-mix(in srgb,var(--paper) 68%,transparent) 50%,color-mix(in srgb,var(--paper) 22%,transparent) 100%)}
 @media(max-width:820px){html::before{background:color-mix(in srgb,var(--paper) 80%,transparent)}}
 .hero-bg::after{background:linear-gradient(90deg,color-mix(in srgb,var(--paper) 40%,transparent) 0%,transparent 60%)}
+/* Menu điện thoại: chỉ khung thả xuống, không phủ cả màn hình */
+@media(max-width:960px){
+  body:has(.nav.open)::before{content:none;display:none}
+  .nav{left:auto;right:max(5vw,12px);width:min(280px,88vw);top:calc(100% + 6px);padding:6px 18px 10px;border:1px solid color-mix(in srgb,var(--earth) 25%,transparent);border-radius:14px;background:color-mix(in srgb,var(--paper) 98%,transparent);-webkit-backdrop-filter:blur(16px);backdrop-filter:blur(16px)}
+  .nav a:last-child{border-bottom:0}
+}
