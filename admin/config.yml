@@ -4,8 +4,8 @@ backend:
   commit_messages:
     update: Cập nhật {{slug}}
 locale: vi
-site_url: https://tramthitrachoanh.netlify.app
-display_url: https://tramthitrachoanh.netlify.app
+site_url: https://tramthitrachoanh.pages.dev
+display_url: https://tramthitrachoanh.pages.dev
 media_folder: assets/img/uploads
 public_folder: /assets/img/uploads
 collections:
