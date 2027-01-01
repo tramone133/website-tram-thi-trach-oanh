@@ -508,3 +508,5 @@ a.soc.js-zalo:hover .zt{fill:#0068ff}
 .pf-meta{margin:0;color:#e3ecdb;font-size:14.5px}
 .pf-card .btn.solid{align-self:flex-start;margin-top:10px;background:#fff;color:#2f4a34;border-color:#fff}
 @media(max-width:820px){.pf-card{grid-template-columns:1fr}.pf-img img{min-height:0;aspect-ratio:5/4}}
+/* Hạn chế lưu ảnh theo cách thông thường (chuột phải, kéo thả, nhấn giữ trên điện thoại) */
+img{-webkit-user-drag:none;user-drag:none;-webkit-touch-callout:none;-webkit-user-select:none;user-select:none}

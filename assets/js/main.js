@@ -69,3 +69,9 @@ document.querySelectorAll('.js-zalo').forEach(function (a) {
   }
   window.addEventListener('scroll', u, { passive: true }); u();
 })();
+// Chặn chuột phải / kéo ảnh / nhấn giữ để lưu ảnh (không chặn được chụp màn hình)
+(function () {
+  function isImg(t) { return t && (t.tagName === 'IMG' || (t.closest && t.closest('figure, .plate, .ph-pic, .lightbox, .pf-img, .hero-portrait'))); }
+  document.addEventListener('contextmenu', function (e) { if (isImg(e.target)) e.preventDefault(); });
+  document.addEventListener('dragstart', function (e) { if (e.target && e.target.tagName === 'IMG') e.preventDefault(); });
+})();
