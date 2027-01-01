@@ -1144,6 +1144,26 @@ collections:
     label: Giảng dạy
     file: content/teaching.json
     fields:
+    - name: examining
+      label: Hội đồng chấm đồ án tốt nghiệp
+      widget: list
+      required: false
+      fields:
+      - {name: date, label: Thời gian, widget: string}
+      - {name: title, label: Tên hoạt động, widget: string}
+      - {name: detail, label: Chi tiết, widget: text, required: false}
+      - {name: title_en, label: Tên (tiếng Anh), widget: string, required: false}
+      - {name: detail_en, label: Chi tiết (tiếng Anh), widget: text, required: false}
+    - name: examining_photos
+      label: Ảnh hội đồng chấm đồ án
+      widget: list
+      required: false
+      fields:
+      - {name: image, label: Ảnh, widget: image}
+      - {name: title, label: Tiêu đề, widget: string, required: false}
+      - {name: detail, label: Chi tiết, widget: string, required: false}
+      - {name: title_en, label: Tiêu đề (tiếng Anh), widget: string, required: false}
+      - {name: detail_en, label: Chi tiết (tiếng Anh), widget: string, required: false}
     - name: portrait
       label: Ảnh đầu trang
       widget: image

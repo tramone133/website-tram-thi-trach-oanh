@@ -271,16 +271,6 @@
   "community_lead_en": "Organising and hosting art and art-education activities for the community and students.",
   "community": [
     {
-      "date": "12/2026",
-      "title": "Thành viên Hội đồng chấm đồ án tốt nghiệp ngành Thiết kế Đồ họa",
-      "detail": "Khoa Mỹ thuật Ứng dụng, Trường Trí tuệ Nhân tạo & Thông tin, Đại học Duy Tân, Đà Nẵng.",
-      "tag": "Hội đồng",
-      "url": "",
-      "title_en": "Member of the graduation project examination board, Graphic Design",
-      "detail_en": "Faculty of Applied Fine Arts, School of Artificial Intelligence & Information, Duy Tan University, Da Nang.",
-      "tag_en": "Examiner"
-    },
-    {
       "date": "11/2024",
       "title": "MC chương trình Triển lãm “Mùa đơm hoa”",
       "detail": "Khoa Giáo dục Nghệ thuật & Thể chất, Trường Đại học Sư phạm – Đại học Đà Nẵng. Triển lãm chào mừng 30 năm thành lập Đại học Đà Nẵng và Ngày Nhà giáo Việt Nam 20/11/2024; trưng bày tác phẩm mỹ thuật của giảng viên và sinh viên.",
@@ -322,20 +312,6 @@
     }
   ],
   "community_photos": [
-    {
-      "image": "/assets/img/uploads/2026-cham-do-an-tot-nghiep-dai-hoc-duy-tan-1.jpg",
-      "title": "Chấm đồ án tốt nghiệp tại Đại học Duy Tân",
-      "detail": "Cùng sinh viên và thành viên hội đồng bên đồ án Thiết kế Đồ họa",
-      "title_en": "Graduation project examination at Duy Tan University",
-      "detail_en": "With a graduating student and board members beside her Graphic Design project"
-    },
-    {
-      "image": "/assets/img/uploads/2026-cham-do-an-tot-nghiep-dai-hoc-duy-tan-2.jpg",
-      "title": "Sinh viên bảo vệ đồ án trước hội đồng",
-      "detail": "Khoa Mỹ thuật Ứng dụng, Đại học Duy Tân",
-      "title_en": "A student defends the project before the board",
-      "detail_en": "Faculty of Applied Fine Arts, Duy Tan University"
-    },
     {
       "image": "/assets/img/uploads/2024-mc-trien-lam-mua-dom-hoa.jpg",
       "title": "MC chương trình Triển lãm “Mùa đơm hoa”",
